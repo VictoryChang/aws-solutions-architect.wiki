@@ -7,3 +7,14 @@
   - Block: mount/boot (address blocks)
   - File: mount
   - Object: neither
+- Choosing storage
+  - EBS: persistent, resilient, isolated from EC2
+  - Instance Store: high performance
+- Choosing a storage class
+  - Cheap: st1/sc1
+  - throughput/stream: st1
+  - boot: not st1/sc1
+  - gp2/3 max: 16K IOPS
+  - io1/2: max 64K IOPS (256K)
+  - Raid0 + EBS: 260K IOPS
+  - Instance Store: > 260K IOPS
