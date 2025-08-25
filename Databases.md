@@ -1,0 +1,6 @@
+- RDS Custom: for MSSQL/Oracle, you get the underlying EC2 and OS
+- RDS Proxy
+  - Pool of connections behind a new URL
+  - Quicker/reuse/low latency
+  - abstract away failures (lower by 66%)
+  - VPC only
