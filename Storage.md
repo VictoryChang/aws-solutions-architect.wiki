@@ -66,4 +66,5 @@
 - Encryption:
   - one DEK per volume, snapshots use the same DEK
   - encryption/decryption is done on host, so no performance loss on EC2
+- Dedicated Network: on by default
 
