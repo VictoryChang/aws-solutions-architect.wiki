@@ -34,3 +34,10 @@
   - fail? set alarm, notifications, recover
 - Termination protection
 - Instance metadata: 169.254.169.254/latest/meta-data
+
+# ECS
+- container def -> task def (task role) -> service def
+- Two modes:
+- EC2: you manage
+- Fargate: serverless, an ENI is placed in your VPC
+
