@@ -23,3 +23,9 @@
   - cannot do cat.io to something
 - ALIAS:
   - naked APEX and domain to service
+- types: public (public & vpc), private (vpc only), split possible
+
+## Route Policies
+  - Simple: www A IP(s), returns all of them
+  - Health Check: global checkers
+    - endpoint / cw alarams/ calculated 
