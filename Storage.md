@@ -12,4 +12,48 @@
   - SSE-C: you give AWS your key everytime
   - SSE-S3: S3 uses a key it manages (AES-256)
   - SSE-KMS: Compliance, role-separation; bucket-keys save on KMS costs by caching the key temporarily
+- Presigned URLs:
+  - Same permissions as the creator (right now) for a limited time
+  - GET/PUT
+  - Can create without access to the file or a missing file
+  - Create it with IAM User, not Roles because it's only available for a limited time
+- Object Lock
+  - Requires versioning
+  - No delete/overwrite
+  - Set Retention: compliance (stuck) and governance (some)
+  - Legal Hold: on/off regardless of retention
+- Access Points
+  - URL -> access policy -> subset of the bucket
+  - subset: prefix, tag, action
+  - Simplifies the bucket policy
+- Multiregion Access Point
+  - version all, enable all replication
+  - one URL, routes to the nearest S3 bucket
+  - Note: there is a delay
+- S3/Glacier select
+  - normally, GET returns all data
+  - select and filter S3 using "SQL"
+
+## Storage Classes
+- Standard
+- Standard IA
+- One Zone IA
+
+- Glacier Instant Retrieval
+- Glacier Flexible
+- Glacier Deep Archive
+- Intelligent Tiering
+  - Moves objects based on a number of days
+  - Archive and Deep are optional
+  - Long lived changing and unknown patterns
+
+- Lifecycle Config
+  - transition based on time, not access
+  - smaller objects cost more
+  - standard (30 day min)
+  - IA/One Zone IA -> Glacier requires 30 days -> Glacier
+  - No One Zone IA -> Glacier Instant Retrieval
+
+- Access Logs: write logs to another S3 bucket
+- S3 Events: notify SNS, SQS, Lambda, and/or EventBridge (use SNS/SQS trust policies)
 
