@@ -1,5 +1,5 @@
 # EC2
-- Ephemeral (temp): Instance store
+- Ephemeral (temp): Instance store (more IOPS/throughput than EBS)
 - Persistent: like EBS
 - Block Size * IOPS = Throughput (if supported end-to-end)
 
