@@ -18,3 +18,19 @@
   - io1/2: max 64K IOPS (256K)
   - Raid0 + EBS: 260K IOPS
   - Instance Store: > 260K IOPS
+- ENI: MAC, IPs, BGS, Security Groups
+  - EC2s can have another ENI
+  - * secondary AMIs are for moveable licenses
+  - * different SGS? can use different ENI
+  - * public DNS: private IP in VPC, public elsewhere
+- AMI
+  - Regional
+  - Bake golden AMIs
+  - Not editable
+  - Can share with others
+  - Can just copy it to another region
+- Instance Checks
+  - checks system/instance
+  - fail? set alarm, notifications, recover
+- Termination protection
+- Instance metadata: 169.254.169.254/latest/meta-data
