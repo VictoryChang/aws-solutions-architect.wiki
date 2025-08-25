@@ -19,3 +19,7 @@
 - MX: Email to DNS
 - TXT: Prove you own the domain
 - TTL at the local DNS
+- CNAME: www.cat.io => cat.io
+  - cannot do cat.io to something
+- ALIAS:
+  - naked APEX and domain to service
