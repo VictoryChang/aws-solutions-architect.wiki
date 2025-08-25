@@ -39,6 +39,15 @@
 - Instance profile: wraps a role
   - meta-data/iam/security-credentials/role-name
   - auto-rotated, so the crdentials are always valid
+- Dedicated: you pay for whole host, no instance charges
+  - One size: # spckets, # cores
+  - Nitro: you can mix sizes
+  - No some AMIs, no RDS, no placement groups
+  - Can share with Organization using "Resource Access Manager"
+- Enhanced Networking:
+  - Host knows multiple ENIs are talking to it
+  - Up I/O, lower host CPU, Up bandwidth, Up packets/sec, Lower latency
+
 
 # ECS
 - container def -> task def (task role) -> service def
