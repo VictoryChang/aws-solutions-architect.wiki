@@ -36,6 +36,9 @@
 - Instance metadata: 169.254.169.254/latest/meta-data
 - User Data: for automation (best practice: bake and boostrap)
   - debug logs: /var/log/cloud-init-output.log
+- Instance profile: wraps a role
+  - meta-data/iam/security-credentials/role-name
+  - auto-rotated, so the crdentials are always valid
 
 # ECS
 - container def -> task def (task role) -> service def
