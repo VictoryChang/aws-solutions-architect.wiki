@@ -34,10 +34,23 @@
   - fail? set alarm, notifications, recover
 - Termination protection
 - Instance metadata: 169.254.169.254/latest/meta-data
+- User Data: for automation (best practice: bake and boostrap)
+  - debug logs: /var/log/cloud-init-output.log
 
 # ECS
 - container def -> task def (task role) -> service def
 - Two modes:
 - EC2: you manage
 - Fargate: serverless, an ENI is placed in your VPC
+
+# EC2 vs ECS (EC2) vs Fargate
+- containers > ECS
+- large and cost-aware: EC2 spot
+- fully managed: Fargate
+- small/burst/batch/periodic: Fargate
+
+# ECR
+- Basic/inspector scanning
+
+
 
