@@ -60,3 +60,7 @@
 
 # EBS
 - Only one AZ; Can create and transfer snapshots regionally (S3) and cross-region
+- Snapshots
+  - full -> incremental -> incremental
+  - Fast Snapshot Restore ($$$)
+
