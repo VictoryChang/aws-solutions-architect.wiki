@@ -18,6 +18,7 @@
 - Takes weeks to months
 - No internet
 - DX is not owned by AWS, they just have equipment there
+- Uses BGP
 
 
 # Directory
