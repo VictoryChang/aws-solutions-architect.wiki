@@ -1,6 +1,33 @@
 # VPC
 - CIDRS: /28 - /16
 - Internet Gateway: maps public IPv4s to Public IPv4 to send data, public IPv4 is not attached to EC2
+- Egress-only IG: IPv6 is always public, allow outbound request to internet only
+- VPC Peering
+  - no overlapping IPs
+  - 1:1 only, not transitive (x A > C)
+  - cross-region uses AWS network
+- Flow logs: metadata (packet data only, no data)
+  - monitor ENIs in a VPC, Subnet, or one ENI
+  - not real time
+  - target: S3, CloudWatch Logs
+  - ICMP=1, TCP=6, UDP=17
+  - NACL = 2 records (outbound and inbound)
+  - SG = 1 record (outbound)
+- VPC Endpoint - Gateway
+  - S3/DynamoDB private access
+  - modifies Route Table
+  - HA in a region
+  - no public access to internet
+
+- VPC Endpoint - Interface
+  - S3 support, no DynamoDB
+  - Not HA (ENI)
+  - Add per AZ
+  - Add Security Group
+  - TCP/IPv4
+  - Uses PrivateLink
+  - You get a DNS
+
 
 # Subnets
 - Reserved CIDRS
