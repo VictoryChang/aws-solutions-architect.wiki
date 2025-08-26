@@ -8,3 +8,6 @@
 - Stack Roles (of logged in user or role)
 - Nested Stacks: Reuse templates
 - Cross-stack Template use a real VPC by reading the output of an existing stack
+- Deletion policy: Delete/Retain/Snapshot (then delete) if exists
+- StackSets: deploy in many accounts/regions
+- Custom: Defined by Lambda
