@@ -68,3 +68,16 @@
   - encryption/decryption is done on host, so no performance loss on EC2
 - Dedicated Network: on by default
 
+# EFS
+- Linux Only (POSIX)
+- For HA: Create one per VPC
+- General Purpose / Max I/O
+- Bursting* / Provisioned
+- Storage: Standard, Infrequent Access
+- Lifecycles
+
+# AWS Backup:
+- Multi-account and Multi-region
+- Consolidate management
+- plans, frequency, etc
+- sources, destinations, locks
