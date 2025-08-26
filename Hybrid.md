@@ -8,12 +8,13 @@
 - HA only if you configure it (need multiple VGW and CGW)
 - Less than 1 Hour
 - Connects a Virtual Private Gateway with a Customer Gateway
-- 2 tunnels is 1.25GB/s max
+- VPN: 2 tunnels is 1.25GB/s max
 - Goes across public internet
 - backup for (or used with) direct connect
 - Types:
   - Static: add static routes for aws and on-prem communicate
   - Dynamic: (requires BGP), let BGP handle this for you
+- Route Propagation: if enabled, will modify the route tables for you 
 
 # Direct Connect
 - physical connection to connect to most AWS public (public VIF) and private services (private VIF)
