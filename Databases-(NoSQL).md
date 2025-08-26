@@ -11,6 +11,8 @@
 - infinite rows, 400kb/item
 - on demand/provisioned (WCR, RCU)
 - backup: on demand or 35 day 1 sec granularity
+- Transactions: DynamoDB+NoSQL + ACID
+
 
 ## DynamoDB DAX
 - install SDK
