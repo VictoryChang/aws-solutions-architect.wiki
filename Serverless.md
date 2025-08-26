@@ -24,3 +24,41 @@
 - Scales with shards (1MB in/2MB out)
 - Records: 1MB
 
+# Firehose
+- Near real-time (~60)
+- Consume > transform (lambda) -> load
+- Target HTTP, Splunk, Redshift, Opensearch, S3
+- Source: Kinesis Data Streams
+- Batches and runs 1MB/60s before sending
+- use case: Change the format of the data that is extracted
+
+# Kinesis Data Analytics
+- Realtime (SQL)
+- Source: Data Stream, Firehose, S3
+- Target: Firehose, Lambda, Data Stream
+- Pull data liek SQL tables -> SQL -> other SQL tables
+- use cases: time series, leader boards, severity, SQL
+
+# Video Streams
+- live video and audio
+- only accessible from API
+- works with Rekognition
+
+# Cognito
+- authn, authz, user management
+- user pool: sign in -> JWT - that's it
+- identity pool: temp aws credentials, guests, federated identity (swap)
+- user pool can feed into identity pool
+
+# Glue
+- Serverless ETL
+- Data Catalog (one per region)
+- Crawlers
+- Jobs
+
+# AppFlow
+- source, destination
+- it's like airbyte
+
+
+
