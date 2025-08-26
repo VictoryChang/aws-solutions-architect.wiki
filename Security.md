@@ -37,5 +37,19 @@
 - multi-account
 - DNS, Flow Log, CloudTrail
 
+# WAF
+- L7
+- SQL Injection/ Cross-site scripting
+- for: CloudFront, ALB, AppSync, APIGW
+- can automate and add rules based on what you see
+- pick a region or global (if cloudfront)
+- max 1500 points compleity to define rules
+- rule groups
+
+# Shield
+- L3/L4
+- Advanced is $3,000 and add CloudFront and R53
+
+
 
 
