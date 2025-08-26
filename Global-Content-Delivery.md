@@ -4,6 +4,7 @@
 - no cache
 
 # CloudFront
+- Caches static and dynamic content
 - Origin S3 or anything with IPv4
 - Regional endpoint
 - Default TTL (24hr)- you can set
