@@ -16,6 +16,7 @@ HTTP/S
 Read Req
 L7 Health Checks
 Rules where to direct traffic
+SSL Offload: HTTPS terminates at ALB, HTTP to target like EC
 
 
 ### NLB
