@@ -1,0 +1,43 @@
+# Athena
+- query schema S3
+- original is unmodified
+- structured, semi-structured, unstructured
+- cloudtrail, elb logs, flow logs, glie, webserver logs, etc
+- for one off since this is serverless (low cost)
+- federated query (connector to non-S3)
+
+# DynamoDB
+- single-digit ms read
+- infinite rows, 400kb/item
+- on demand/provisioned (WCR, RCU)
+- backup: on demand or 35 day 1 sec granularity
+
+# DynamoDB DAX
+- install SDK
+- just one call (can write too)
+- one per AZ in VPC
+- 1 Primary, many Read Replicas (autofailover), HA
+- GET, Query, Scan
+- In memory cache
+- Eventually consistent
+
+# DynamoDB Global Tables
+- multi-master, cross-region (all R/W)
+- Last writer wins
+- eventually consistent
+- strongly consistent only on writer
+- replica (within a second)
+- Global HA/ Global DR
+
+# Streams/Triggers
+- "trigger architecture"
+- keep changes for 24 hours (insert, update, delete)
+- views: keys, new image, old image, new+old image
+- lambda can process these changes
+- query: based on Partition or Composite key; can filter, but you pay for all of the data
+- scan: less efficient, it does a full scan, so you pay for all of the data in the table
+
+# Consistency
+- 3AZ, one node is leader
+- replication (ms) is eventually consistent
+- strongly consist: read the leader node
