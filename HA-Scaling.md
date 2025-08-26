@@ -1,0 +1,37 @@
+# ELB
+- /27 recommended, 8 IPs/subnet needed
+- Cross zone LB (accross AZ's) is default now
+- Internet facing, private
+- Listeners: rules to route paths
+
+# Gateway Load Balancer
+- Run and scal 3rd party security products
+- GENEVE protocol
+- point user to GWLB
+
+##ALB vs NLB
+
+### ALB
+HTTP/S
+Read Req
+L7 Health Checks
+Rules where to direct traffic
+
+
+### NLB
+- TCP/TLS/UDP/TCP_UDP
+- Anything not HTTP/S
+- Really fast
+- Low level health checks
+- Gives static IP
+- unbroken E2E encryption
+
+# ASG
+- min, desired, max
+- subnet groups
+- simple (+1), scaled (-2, -1, 0, 1, 2), target (40% CPU)
+- cooldown
+- self-healing 1:1:1
+- can use LB health checks
+- user more smaller instances
+- queues: ApproximateNumberOfMessagesVisible
