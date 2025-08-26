@@ -35,3 +35,32 @@
 - AWS #3, EFS, FSx
 - Can schedule and run incremental
 
+
+# FSX Windows (hold)
+# FSx Lustre (hold)
+
+# Storage Gateway - Volume
+- iSCSI (raw block)
+- storage mode is on prem
+- cache mode: extend datacenter because storage is on AWS, cache is on prem
+
+# Storage Gateway - File
+- link on prem to S3
+- NSF/SMB
+- local cache on prem
+
+# Storage Gateway - Tape
+- Sequential
+- iSCSI
+- local cache
+- library -> S3, shelf -> Glacier
+- historical backups
+
+# Transfer Policy
+- to and from S3/EFS
+- FTPS, FTP, SFTP (SSH)
+login: Directory, managed, custom (lambda, api gw)
+
+public: sftp
+vpc/internet: sftp/ftps, dx/vpn
+vpc internal: sftp, ftp, ftps, cx,vpn
