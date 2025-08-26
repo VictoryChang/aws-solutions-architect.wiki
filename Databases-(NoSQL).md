@@ -12,7 +12,7 @@
 - on demand/provisioned (WCR, RCU)
 - backup: on demand or 35 day 1 sec granularity
 
-# DynamoDB DAX
+## DynamoDB DAX
 - install SDK
 - just one call (can write too)
 - one per AZ in VPC
@@ -21,7 +21,7 @@
 - In memory cache
 - Eventually consistent
 
-# DynamoDB Global Tables
+## DynamoDB Global Tables
 - multi-master, cross-region (all R/W)
 - Last writer wins
 - eventually consistent
@@ -29,7 +29,7 @@
 - replica (within a second)
 - Global HA/ Global DR
 
-# Streams/Triggers
+## Streams/Triggers
 - "trigger architecture"
 - keep changes for 24 hours (insert, update, delete)
 - views: keys, new image, old image, new+old image
@@ -37,7 +37,27 @@
 - query: based on Partition or Composite key; can filter, but you pay for all of the data
 - scan: less efficient, it does a full scan, so you pay for all of the data in the table
 
-# Consistency
+## Indexes
+- both are sparse indexes (drops nulls on null cols)
+- projection is possible
+- local: diff sort, same partition, max 5, share RCU/WCU, create @start
+- global: diff partition/sort, max 20, own RCU/WCU, create anytime
+
+
+## Redshift
+- PB data warehoyse
+- OLAP (online analytical processing) - column base
+- spectrum - can query S4 directly
+- federated query - from other databases
+- server-based
+- one AZ, High performance (replicates 1 node)
+leader node (orchestrate) and worker nodes
+enhanced VPC routing
+automated snapshots (1 day, hold for 35 days) or manual
+source: Firehose, DMS
+
+
+## Consistency
 - 3AZ, one node is leader
 - replication (ms) is eventually consistent
 - strongly consist: read the leader node
