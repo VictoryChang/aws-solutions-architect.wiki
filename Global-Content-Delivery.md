@@ -12,6 +12,8 @@
 - Behaviors: watch a request ... 
 - *.cloudfront.net
 - server name indication (different routes)
+- Origin Access Identity: ie lock S3 bucket so only cloudfront can access the content
+  - Optional: signed Cookie/URL 
 
 ## Lambda@Edge
 - lightweight python/Node.JS
