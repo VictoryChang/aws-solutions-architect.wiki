@@ -48,8 +48,9 @@
 
 # Shield
 - L3/L4
-- Advanced is $3,000 and add CloudFront and R53
-
+- Standard: R53, CloudFront, Global Accelerator
+- Advanced: $3,000/mo/Organization with 1 year lock-in
+  - EIP (EC2), Classic/Network LB
 
 
 
