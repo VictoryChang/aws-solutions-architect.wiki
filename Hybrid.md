@@ -13,7 +13,7 @@
 - backup for (or used with) direct connect
 
 # Direct Connect
-- physical connection to connect to most AWS public and private services
+- physical connection to connect to most AWS public (public VIF) and private services (private VIF)
 - Business -> AWS DX -> 3rd DX -> AWS
 - Takes weeks to months
 - No internet
