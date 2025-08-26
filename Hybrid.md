@@ -11,6 +11,9 @@
 - 2 tunnels is 1.25GB/s max
 - Goes across public internet
 - backup for (or used with) direct connect
+- Types:
+  - Static: add static routes for aws and on-prem communicate
+  - Dynamic: (requires BGP), let BGP handle this for you
 
 # Direct Connect
 - physical connection to connect to most AWS public (public VIF) and private services (private VIF)
