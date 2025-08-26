@@ -2,6 +2,15 @@
 - Deny, Allow, Deny
 - Users: max 5000/acct, max: 10 Groups
 - Role: trust policy, permission policy
+  - can be used for external access via assume role
+- Password Policies
+- Audit: Credential Reports / Last Access
+- Policy: [Sid]: [Effect] [Principal] [Action] [Resource] [Condition]
+- Policy conditions: aws:SourceIP, aws:RequestedRegion, ec2:ResourceTag, aws:MultifactorAuthPresent, aws:principalOrgID
+- Permission Boundaries: Maximum permissions for users and roles
+- Assume Role: Gives up your current Role
+- Policies: (S3, SQS, SNS, Lambda): A condition to give you permission
+- Limits: Users (5000), Group for 1 User (10), Groups (300), Users in one group (infinite)
 
 # Organizations
 - Management account
