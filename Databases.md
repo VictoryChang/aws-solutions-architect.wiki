@@ -1,6 +1,71 @@
+# DynamoDB
+- Transactions: DynamoDB+NoSQL + ACID
+
+
+# RDS
+- 6 flavors
+- Requires a subnet group
+- Primary > Standby (sync)
+- Primary > Read Replicas (async) - up to 5
+- Multi-AZ Instance
+  - all R/W goes to primary, one standby
+  - backup snapshots go to S3
+  - auto failover to secondary
+  - 60-120s failover
+
+- Multi-AZ Cluster
+  - 1 writer, 2 readers (sync)
+  - Endpoints:
+    - cluster: writer
+    - reader: writer + readers
+    - instance: one per instance
+  - 35s failover + transactions
+
+- Backup and Restore
+  - backed by S3 (regionally available)
+  - full, then incremental
+  - manual or automated (35 day, 5min PIT)
+  - authn stays the same
+
+
 - RDS Custom: for MSSQL/Oracle, you get the underlying EC2 and OS
 - RDS Proxy
   - Pool of connections behind a new URL
   - Quicker/reuse/low latency
   - abstract away failures (lower by 66%)
   - VPC only
+
+
+# Aurora
+- primary and 0+ replicas
+- shared volume across AS, 6 copies of data stored
+- don't specify storage
+- billed for most used
+- writer endpoint, reader endpoint, custom (configurable) endpoints
+- backups (like RDS)
+- fast cloning
+- Multi-master: all are R/W
+  - no load balancers
+  - your app connects to all nodes individually
+
+# Aurora Serverless
+- Capacity Units (0 = paused)
+- From a pool (proxy fleet_
+- Can pause after N minutes
+
+# Global DR
+- ~1 seconf primary -> secomndary
+- cross-region DR
+- global read (6 other regions)
+
+
+# Database Migration Service
+- source > destination (one must be AWS)
+- Types:
+  - Full (bulk)
+  - Full + CDC
+  - CDC
+- Schema Conversion Tool
+  - Maps one DB schema to another
+  - Not for the same type of engine
+- Could use Snowball
