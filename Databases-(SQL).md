@@ -1,7 +1,3 @@
-# DynamoDB
-- Transactions: DynamoDB+NoSQL + ACID
-
-
 # RDS
 - 6 flavors
 - Requires a subnet group
