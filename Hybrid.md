@@ -9,7 +9,7 @@
 - Less than 1 Hour
 - Connects a Virtual Private Gateway with a Customer Gateway
 - VPN: 2 tunnels is 1.25GB/s max
-- Goes across public internet
+- Goes across public internet (hops!)
 - backup for (or used with) direct connect
 - Types:
   - Static: add static routes for aws and on-prem communicate
