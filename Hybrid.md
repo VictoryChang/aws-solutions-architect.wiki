@@ -6,7 +6,7 @@
 # Site-to-Site VPN
 - Connect AWS to On-prem
 - HA only if you configure it (need multiple VGW and CGW)
-- Less than 1 Hour
+- Less than 1 Hour, all software
 - Connects a Virtual Private Gateway with a Customer Gateway
 - VPN: 2 tunnels is 1.25GB/s max
 - Goes across public internet (hops!)
