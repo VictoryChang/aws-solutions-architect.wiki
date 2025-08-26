@@ -1,0 +1,34 @@
+# Global Accelerator
+- you > public internet, edge -> aws netword > service
+- only supports TCP/UDP
+- no cache
+
+# CloudFront
+- Origin S3 or anything with IPv4
+- Regional endpoint
+- Default TTL (24hr)- you can set
+- Cache-Control
+- Invalidation: takes time
+- Behaviors: watch a request ... 
+- *.cloudfront.net
+- server name indication (different routes)
+
+## Lambda@Edge
+- lightweight python/Node.JS
+- can apply in 4 locations by hooking it into the CloudFront path
+- use case: A/B testing (inject), defining what origin to send it to based on content
+
+# ACM
+- HTTP[S]
+- public and private (on laptop)
+- autorenewal if in ACM, otherwise you rotate it
+- for CloudFront/ACM, not EC@
+- regional
+- for CloudFront, this must be us-east-1
+
+# Local Zones:
+- for low latency
+- ie us-west-2-lax-1a
+- built closer to the customer
+- 1 zone only
+- highest performance
