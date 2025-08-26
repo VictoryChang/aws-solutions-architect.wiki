@@ -60,5 +60,20 @@
 - source, destination
 - it's like airbyte
 
+# Step Functions
+- start > states > end
+- max 1 year
+- standard (default)
+- express (5min)
+- states: transitions + tasks (i.e. Lambda)
+
+# API Gateway
+- cache (on stage), can be encrypted
+- cognito user pool/lambda
+- edge: uses Cloudfront network
+- region: one region
+- private: inside your VPC
+- max: 29 seconds
+
 
 
