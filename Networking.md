@@ -37,7 +37,7 @@
   - 4: reserved
   - last: broadcast
 - Route Tables: route to the most specific rule
-- NACL: allow/deny using the first matching rule number
+- NACL: allow/deny using the lowest rule number first
 - NAT: hide CIDR behind one IP, create one per AZ for high availability
 
 # Route53
