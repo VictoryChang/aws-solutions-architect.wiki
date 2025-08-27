@@ -15,6 +15,7 @@
 
 
 ## DynamoDB DAX
+- millisecond to microsecond
 - install SDK
 - just one call (can write too)
 - one per AZ in VPC
