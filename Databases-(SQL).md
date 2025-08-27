@@ -8,6 +8,8 @@
   - backup snapshots go to S3
   - auto failover to secondary
   - 60-120s failover
+- Enhanced Monitoring
+  - monitor OS of DB in real-time
 
 - Multi-AZ Cluster
   - 1 writer, 2 readers (sync)
