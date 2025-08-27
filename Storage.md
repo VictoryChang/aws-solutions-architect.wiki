@@ -6,8 +6,10 @@
 - Bucket (resource) Policies: allow other accounts and anonymous access
 - Static hosting: for Route53, the bucket name matters
 - Cost: Storage, data out, # requests
-- Versioning: `disable`, `enable`, `suspend` (cannot go from `enable` -> `disable`)
-- MFA Delete: cannot change versionpolicy or delete versions; version-specific deletions are permanently
+- Versioning*: `disable`, `enable`, `suspend` (cannot go from `enable` -> `disable`)
+  - prevent accidental deletion of object
+- MFA Delete*: cannot change versionpolicy or delete versions; version-specific deletions are permanently
+  - prevent changing versioning on/off and permanent deletion, unless you use mfa
 - Performance: PUT (max: 5GB), multi-part upload (100MB+); retry & ^ rate of transfer using Edge/AWS Network
 - Server-side Encryption (object)
   - SSE-C: you give AWS your key everytime
