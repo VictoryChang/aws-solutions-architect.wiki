@@ -51,6 +51,8 @@
 - Session stickiness
 - Launch Config (v1): ASG only, Launch Template(v2): versions, placement groups, ASG and directly
   - both not modifiable
+- Default Metrics: CPU, Disk Read/Write, Network In/Out
+- Agent Metrics: Memory, Disk Swap, Disk Space, Page File, Log Collection 
 
 # ECS
 - container def -> task def (task role) -> service def
