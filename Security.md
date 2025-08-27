@@ -46,6 +46,7 @@
 - pick a region or global (if cloudfront)
 - max 1500 points compleity to define rules
 - rule groups
+- rate-based rules: rate-limit the number of calls an IP can make per some time (ex: 100 calls/5 mins)
 
 # Shield
 - L3/L4
