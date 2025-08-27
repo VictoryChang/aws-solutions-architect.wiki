@@ -2,6 +2,7 @@
 - 0B to 5TB
 - Unlimited objects
 - Buckets: up to 1000
+- 5,500 GETS/HEAD /sec and 3,500 Others /sec
 - Bucket (resource) Policies: allow other accounts and anonymous access
 - Static hosting: for Route53, the bucket name matters
 - Cost: Storage, data out, # requests
