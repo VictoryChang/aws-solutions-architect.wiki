@@ -39,3 +39,4 @@ SSL Offload: HTTPS terminates at ALB, HTTP to target like EC
 - can use LB health checks
 - user more smaller instances
 - queues: ApproximateNumberOfMessagesVisible
+- you can temporarily pause scaling
