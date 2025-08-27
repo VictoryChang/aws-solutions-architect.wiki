@@ -20,7 +20,7 @@
   - Create it with IAM User, not Roles because it's only available for a limited time
 - Object Lock
   - Requires versioning
-  - No delete/overwrite
+  - No delete/overwrite (WORM)
   - Set Retention: compliance (stuck) and governance (some)
   - Legal Hold: on/off regardless of retention
 - Access Points
