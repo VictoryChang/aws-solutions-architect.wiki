@@ -14,6 +14,7 @@
 # SQS
 - < 256KB
 - visibility timeout
+- retained for 4 days by default, can be changed to up to 14 days
 - both producers and consumers can be in ASG
 - standard (infinite), FIFO (300/s, 3000/s if batched)
 - short/long polling*
