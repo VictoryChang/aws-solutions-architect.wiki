@@ -43,12 +43,10 @@
   - You can only send events to one target (SNS, SQS, Lambda) per bucket
 
 
-
 ## Storage Classes
 - Standard
 - Standard IA
 - One Zone IA
-
 - Glacier Instant Retrieval
   - Accessible in 1-5 minutes
 - Glacier Flexible
@@ -88,3 +86,7 @@
 - Consolidate management
 - plans, frequency, etc
 - sources, destinations, locks
+
+# FSx for Lustre
+- high performance, parallel file system for hot data
+  - use case: ML workloads
