@@ -68,4 +68,6 @@
 - Basic/inspector scanning
 
 
+# EKS
+- can use add-ons like adding/configuring an ALB
 
