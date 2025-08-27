@@ -1,11 +1,14 @@
 # Lambda
 - SnapStart: snapshots memory and storage when initialization of a new version is finished, low latency to access. Goes around cold starts.
   - supports Java (free), Python, .NET
+
 # Amazon MQ
 - queue for JSM/AMQP/MQTT/OpenWire/STOMP
 - for migration (use SNS/SQS for new apps)
 - private VPC support only
 
+# SNS
+- use case: fanout architecture
 
 # SQS
 - < 256KB
