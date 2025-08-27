@@ -27,6 +27,7 @@
   - URL -> access policy -> subset of the bucket
   - subset: prefix, tag, action
   - Simplifies the bucket policy
+  - Use case: restrict VPC
 - Multiregion Access Point
   - version all, enable all replication
   - one URL, routes to the nearest S3 bucket
