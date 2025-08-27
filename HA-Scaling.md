@@ -30,7 +30,10 @@ SSL Offload: HTTPS terminates at ALB, HTTP to target like EC
 # ASG
 - min, desired, max
 - subnet groups
-- simple (+1), scaled (-2, -1, 0, 1, 2), target (40% CPU)
+- types of scaling:
+  - dynamic: simple (+1), scaled (-2, -1, 0, 1, 2), target (40% CPU)
+  - scheduled: if you know the exact times high load occurs
+  - predictive: assumes the instances are the same size
 - cooldown
 - self-healing 1:1:1
 - can use LB health checks
