@@ -55,7 +55,7 @@
   - Default: CPU, Disk Read/Write, Network In/Out
   - Agent: Memory, Disk Swap, Disk Space, Page File, Log Collection 
 - Capacity Reservations: reserved compute capacity in an AZ to ensure that it is available for a critical workload/migration
-- Limits: On-Demand vCPU/region (submit request), 20 RI/region, #Spot/region
+- Limits: On-Demand vCPU/region (submit request)
 
 # ECS
 - container def -> task def (task role) -> service def
