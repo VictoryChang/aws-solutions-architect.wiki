@@ -11,6 +11,7 @@
 - standard (infinite), FIFO (300/s, 3000/s if batched)
 - short/long polling*
 - queue policies allow other accounts
+- use cases: decoupling, reduce throttling
 
 
 # EventBridge
