@@ -23,8 +23,8 @@
 - Object Lock
   - Requires versioning
   - No delete/overwrite (WORM)
-  - Set Retention: compliance (stuck) and governance (some)
-  - Legal Hold: on/off regardless of retention
+  - Set Retention: compliance (stuck) and governance (some) with some period of time or infinite
+  - Legal Hold: on/off regardless of retention (no duration can be specified)
 - Access Points
   - URL -> access policy -> subset of the bucket
   - subset: prefix, tag, action
