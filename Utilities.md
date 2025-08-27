@@ -14,4 +14,4 @@
 
 
 # CloudFormation Templates
-- Instance Scheduler: automate the stop/start of EC2, ASG, and RDS services - ie Business Hours only
+- `Instance Scheduler on AWS`: automate the stop/start of EC2, ASG, and RDS services - ie Business Hours only
