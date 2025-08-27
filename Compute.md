@@ -51,14 +51,18 @@
 - Session stickiness
 - Launch Config (v1): ASG only, Launch Template(v2): versions, placement groups, ASG and directly
   - both not modifiable
-- Default Metrics: CPU, Disk Read/Write, Network In/Out
-- Agent Metrics: Memory, Disk Swap, Disk Space, Page File, Log Collection 
+- Metrics:
+  - Default: CPU, Disk Read/Write, Network In/Out
+  - Agent: Memory, Disk Swap, Disk Space, Page File, Log Collection 
+- Capacity Reservations: reserved compute capacity in an AZ to ensure that it is available for a critical workload/migration
+- Limits: On-Demand vCPU/region (submit request), 20 RI/region, #Spot/region
 
 # ECS
 - container def -> task def (task role) -> service def
 - Two modes:
 - EC2: you manage
 - Fargate: serverless, an ENI is placed in your VPC
+
 
 # EC2 vs ECS (EC2) vs Fargate
 - containers > ECS
