@@ -26,4 +26,6 @@
 - SSO
 - Config (mandatory, recommended, optional)
 - CloudTrail
-- Drift: get notified vis SNS when there is a change in Control Tower ie OU is moved
+- Drift: set up notifications when a configuration change has occurred
+  - Example: Account had moved to another OU
+  - Purpose: Compliance/Governance
