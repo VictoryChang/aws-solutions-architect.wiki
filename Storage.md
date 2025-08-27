@@ -47,6 +47,7 @@
 - One Zone IA
 
 - Glacier Instant Retrieval
+  - Accessible in 1-5 minutes
 - Glacier Flexible
 - Glacier Deep Archive
 - Intelligent Tiering
