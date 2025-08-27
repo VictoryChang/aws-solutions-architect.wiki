@@ -43,6 +43,8 @@
 - Multi-master: all are R/W
   - no load balancers
   - your app connects to all nodes individually
+  - RPO: 1 sec - how much data can you lose
+  - RTO: < 1 min - how quickly you must be able to recover
 
 # Aurora Serverless
 - Capacity Units (0 = paused)
