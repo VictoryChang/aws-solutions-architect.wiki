@@ -62,6 +62,7 @@
 - Data Catalog (one per region)
 - Crawlers
 - Jobs
+- use case: file conversion (ie csv -> parquet)
 
 # AppFlow
 - source, destination
