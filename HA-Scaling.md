@@ -30,6 +30,7 @@ SSL Offload: HTTPS terminates at ALB, HTTP to target like EC
 # ASG
 - min, desired, max
 - subnet groups
+- can update a target group (editable) with different launch template/configuration (not editable)
 - types of scaling:
   - dynamic: simple (+N, enforces cooldown),
   - dynamic: step-scaled (-2, -1, 0, 1, 2), can specify a warm up time after it completes to give it time to doo addt processing before use
