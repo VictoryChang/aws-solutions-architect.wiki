@@ -11,3 +11,7 @@
 - Deletion policy: Delete/Retain/Snapshot (then delete) if exists
 - StackSets: deploy in many accounts/regions
 - Custom: Defined by Lambda
+
+
+# CloudFormation Templates
+- Instance Scheduler: automate the stop/start of EC2, ASG, and RDS services - ie Business Hours only
