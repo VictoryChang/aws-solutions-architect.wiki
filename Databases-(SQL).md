@@ -46,8 +46,10 @@
 
 # Aurora Serverless
 - Capacity Units (0 = paused)
-- From a pool (proxy fleet_
+- From a pool (proxy fleet)
 - Can pause after N minutes
+- each ACU is 2GiB of memory
+- Can automatically scale up/down based on load
 
 # Global DR
 - ~1 seconf primary -> secomndary
