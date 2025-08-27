@@ -31,7 +31,9 @@ SSL Offload: HTTPS terminates at ALB, HTTP to target like EC
 - min, desired, max
 - subnet groups
 - types of scaling:
-  - dynamic: simple (+N, enforces cooldown), scaled (-2, -1, 0, 1, 2), target (40% CPU)
+  - dynamic: simple (+N, enforces cooldown),
+  - dynamic: step-scaled (-2, -1, 0, 1, 2), can specify a warm up time after it completes to give it time to doo addt processing before use
+  - target (40% CPU)
   - scheduled: if you know the exact times high load occurs
   - predictive: best for same size instances
 - cooldown
