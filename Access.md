@@ -12,6 +12,9 @@
 - Policies: (S3, SQS, SNS, Lambda): A condition to give you permission
 - Limits: Users (5000), Group for 1 User (10), Groups (300), Users in one group (infinite)
 
+# Budgets
+- Cost Anomaly Detection (ML) - find outliers
+
 # Organizations
 - Management account
 - Add/Create accounts and role switch
