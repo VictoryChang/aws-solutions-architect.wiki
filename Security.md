@@ -39,7 +39,8 @@
 
 # WAF
 - L7
-- SQL Injection/ Cross-site scripting
+- SQL Injection/ Cross-site scripting/
+- allow/block geographic locations
 - for: CloudFront, ALB, AppSync, APIGW
 - can automate and add rules based on what you see
 - pick a region or global (if cloudfront)
