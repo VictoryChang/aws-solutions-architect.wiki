@@ -26,3 +26,4 @@
 - SSO
 - Config (mandatory, recommended, optional)
 - CloudTrail
+- Drift: get notified vis SNS when there is a change in Control Tower ie OU is moved
