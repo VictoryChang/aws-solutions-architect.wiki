@@ -1,4 +1,5 @@
 # ELB
+- regional
 - /27 recommended, 8 IPs/subnet needed
 - Cross zone LB (accross AZ's) is default now
 - Internet facing, private
