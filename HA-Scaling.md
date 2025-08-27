@@ -33,7 +33,7 @@ SSL Offload: HTTPS terminates at ALB, HTTP to target like EC
 - types of scaling:
   - dynamic: simple (+1), scaled (-2, -1, 0, 1, 2), target (40% CPU)
   - scheduled: if you know the exact times high load occurs
-  - predictive: assumes the instances are the same size
+  - predictive: best for same size instances
 - cooldown
 - self-healing 1:1:1
 - can use LB health checks
