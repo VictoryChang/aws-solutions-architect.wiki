@@ -23,6 +23,7 @@
 # EventBridge
 - default event bus - events are JSON
 - rules > match event > target
+  - use case: target can be creating ECS tasks
 - cron
 
 # Kinesis Data Streams
