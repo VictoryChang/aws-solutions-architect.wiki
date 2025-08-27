@@ -51,7 +51,7 @@
 # Shield
 - L3/L4
 - Standard: R53, CloudFront, Global Accelerator
-- Advanced: $3,000/mo/Organization with 1 year lock-in
+- Advanced: $3,000/mo/Organization with 1 year lock-in, more sophisticated DDoS prevention/monitoring/team
   - EIP (EC2), Classic/Network LB
 
 # Firewall Manager
