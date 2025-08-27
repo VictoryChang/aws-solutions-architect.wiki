@@ -54,5 +54,8 @@
 - Advanced: $3,000/mo/Organization with 1 year lock-in
   - EIP (EC2), Classic/Network LB
 
+# Firewall Manager
+- Simplify WAF and maintenance across multiple accounts
+
 
 
