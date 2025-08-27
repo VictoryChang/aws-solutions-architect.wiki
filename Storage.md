@@ -37,6 +37,7 @@
   - select and filter S3 using "SQL"
 - Access Logs: write logs to another S3 bucket
 - S3 Events: notify SNS, SQS, Lambda, and/or EventBridge (use SNS/SQS trust policies)
+  - You can only send events to one target (SNS, SQS, Lambda) per bucket
 
 
 
