@@ -21,6 +21,9 @@
 - Service control policies
 - Cloudtrail to S3/CloudWatch Logs
 
+# Resource Access Manager (RAM)
+- create resources once at an account or Organization level and share it with other accounts
+
 # Control Tower
 - Organizations (Account Factory, SCP)
 - SSO
