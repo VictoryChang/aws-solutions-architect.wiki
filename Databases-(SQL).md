@@ -50,7 +50,8 @@
 - Global
   - RPO (point): 1 sec - how much data can you lose
   - RTO (time): < 1 min - how quickly you must be able to recover
-  - Global read, cross-region DR by promoting a secondary cluster
+  - Global read, cross-region DR by promoting a secondary cluster, ~1s replication (storage layer)
+  - Secondaries have 16 RR
 - Restore (new cluster), Backtrack (same cluster)
 - Clone (copy-on-write): only stores the changes to the original data, uses much less storage
 
