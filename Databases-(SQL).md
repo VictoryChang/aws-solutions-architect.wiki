@@ -50,6 +50,7 @@
 - Global
   - RPO (point): 1 sec - how much data can you lose
   - RTO (time): < 1 min - how quickly you must be able to recover
+  - Global read, cross-region DR by promoting a secondary cluster
 - Restore (new cluster), Backtrack (same cluster)
 - Clone (copy-on-write): only stores the changes to the original data, uses much less storage
 
@@ -61,11 +62,6 @@
 - Can pause after N minutes
 - each ACU is 2GiB of memory
 - Can automatically scale up/down based on load
-
-# Global DR
-- ~1 seconf primary -> secomndary
-- cross-region DR
-- global read (6 other regions)
 
 
 # Database Migration Service
