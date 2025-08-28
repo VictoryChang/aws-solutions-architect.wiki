@@ -2,6 +2,7 @@
 - SnapStart: snapshots memory and storage when initialization of a new version is finished, low latency to access. Goes around cold starts.
   - supports Java (free), Python, .NET
 - Credentials: you can hide environment variables by using KMS. The default will show to everyone on Lambda console. Use KMS instead so that you can restrict access to actual content.
+- Up to 10 GB of ephemeral storage
 
 # Amazon MQ
 - queue for JSM/AMQP/MQTT/OpenWire/STOMP
