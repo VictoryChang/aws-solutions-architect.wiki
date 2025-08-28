@@ -18,7 +18,6 @@
   - modifies Route Table
   - HA in a region
   - no public access to internet
-
 - VPC Endpoint - Interface
   - S3 support, no DynamoDB
   - Not HA (ENI)
@@ -27,7 +26,7 @@
   - TCP/IPv4
   - Uses PrivateLink
   - You get a DNS
-
+- Network Firewall: VPC level security
 
 # Subnets
 - Reserved CIDRS
@@ -39,6 +38,8 @@
 - Route Tables: route to the most specific rule
 - NACL: allow/deny using the lowest rule number first
 - NAT: hide CIDR behind one IP, create one per AZ for high availability
+
+
 
 # Route53
 - Name servers (NS): point to next DNS server
