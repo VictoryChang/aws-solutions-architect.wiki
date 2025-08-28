@@ -38,10 +38,10 @@
 # Aurora
 - uses: SSD by default (high IOPS, low latency)
 - primary and 0+ replicas
-- shared volume across AS, 6 copies of data stored
+- shared volume across AZs, 6 copies of data stored
 - don't specify storage
 - billed for most used
-- writer endpoint, reader endpoint, custom (configurable) endpoints
+- writer endpoint, reader endpoint (all RR, writer otherwise), custom (configurable) endpoints
 - backups (like RDS)
 - fast cloning
 - Multi-master: all are R/W
