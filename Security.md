@@ -35,7 +35,7 @@
 
 # GuardDuty (Account Logs)
 - multi-account
-- DNS, Flow Log, CloudTrail
+- DNS, Flow Log, CloudTrail, Suspicious S3 activity
 
 # WAF
 - L7
