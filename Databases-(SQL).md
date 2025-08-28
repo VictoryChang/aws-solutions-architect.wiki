@@ -33,6 +33,7 @@
   - abstract away failures (lower by 66%)
   - VPC only
 
+- Enhanced CloudWatch metrics: OS processes and RDS Child processes 
 
 # Aurora
 - primary and 0+ replicas
