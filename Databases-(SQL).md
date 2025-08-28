@@ -52,6 +52,7 @@
   - RTO (time): < 1 min - how quickly you must be able to recover
   - Global read, cross-region DR by promoting a secondary cluster, ~1s replication (storage layer)
   - Secondaries have 16 RR
+  - Max 5 secondary regions
 - Restore (new cluster), Backtrack (same cluster)
 - Clone (copy-on-write): only stores the changes to the original data, uses much less storage
 
