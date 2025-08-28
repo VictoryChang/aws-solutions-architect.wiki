@@ -57,6 +57,7 @@
 - Capacity Reservations: reserved compute capacity in an AZ to ensure that it is available for a critical workload/migration
 - Limits: On-Demand vCPU/region (submit request)
 - Can set EBS don't delete on the root volume itself (directly on EBS)
+- Use Elastic Fabric Adapter over ENI for High Performance Computing
 
 # ECS
 - container def -> task def (task role) -> service def
