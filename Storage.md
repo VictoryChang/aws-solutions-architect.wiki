@@ -72,6 +72,7 @@
   - one DEK per volume, snapshots use the same DEK
   - encryption/decryption is done on host, so no performance loss on EC2
 - Dedicated Network: on by default
+- You can modify it while it is being used
 
 # EFS
 - Linux Only (POSIX)
