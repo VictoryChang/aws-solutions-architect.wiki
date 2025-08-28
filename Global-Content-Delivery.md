@@ -2,6 +2,7 @@
 - you > public internet, edge -> aws netword > service
 - only supports TCP/UDP
 - no cache
+- hide everything behind two static IPs
 
 # CloudFront
 - Caches static and dynamic (?name=jeff) content
