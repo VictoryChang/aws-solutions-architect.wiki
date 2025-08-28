@@ -36,7 +36,7 @@
 - Enhanced CloudWatch metrics: OS processes and RDS Child processes 
 
 # Aurora
-- uses: SSD by default (high IOPS)
+- uses: SSD by default (high IOPS, low latency)
 - primary and 0+ replicas
 - shared volume across AS, 6 copies of data stored
 - don't specify storage
