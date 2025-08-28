@@ -50,6 +50,7 @@
 - Global
   - RPO: 1 sec - how much data can you lose
   - RTO: < 1 min - how quickly you must be able to recover
+- Restore (new cluster), Backtrack (same cluster)
 
 
 # Aurora Serverless
