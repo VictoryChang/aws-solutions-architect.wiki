@@ -48,15 +48,16 @@
   - no load balancers
   - your app connects to all nodes individually
 - Global
-  - RPO: 1 sec - how much data can you lose
-  - RTO: < 1 min - how quickly you must be able to recover
+  - RPO (point): 1 sec - how much data can you lose
+  - RTO (time): < 1 min - how quickly you must be able to recover
 - Restore (new cluster), Backtrack (same cluster)
 - Clone (copy-on-write): only stores the changes to the original data, uses much less storage
 
 
 # Aurora Serverless
 - Capacity Units (0 = paused)
-- From a pool (proxy fleet)
+- ACU is from AWS's Pool
+- Proxy Fleet: AWS's compute that talks with ACU
 - Can pause after N minutes
 - each ACU is 2GiB of memory
 - Can automatically scale up/down based on load
