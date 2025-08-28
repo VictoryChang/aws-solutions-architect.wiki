@@ -59,13 +59,11 @@
 - Can set EBS don't delete on the root volume itself (directly on EBS)
 
 ## Enhanced Networking
-- Higher bandwidth, higher packets per second, lower latency
 - Elastic Network Adapter
   -  Higher bandwidth, higher packets per second, lower latency
+  - default for newer instances
 - Elastic File Adapter
   - ENA for High Performance Compute
-
-- Use Elastic Fabric Adapter over ENI for High Performance Computing
 
 # ECS
 - container def -> task def (task role) -> service def
