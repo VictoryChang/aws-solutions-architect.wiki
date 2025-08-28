@@ -66,6 +66,7 @@
 - Crawlers
 - Jobs
 - use case: file conversion (ie csv -> parquet)
+- Bookmarks: keep track of what has already been processed
 
 # AppFlow
 - source, destination
