@@ -33,6 +33,7 @@
 - 24 hour default hold
 - Scales with shards (1MB in/2MB out)
 - Records: 1MB
+- Target: S3, RedShift
 
 # Firehose
 - Near real-time (~60)
