@@ -12,6 +12,7 @@
 - on demand/provisioned (WCR, RCU)
 - backup: on demand or 35 day 1 sec granularity
 - Transactions: DynamoDB+NoSQL + ACID
+- Has auto-scaling
 
 
 ## DynamoDB DAX
