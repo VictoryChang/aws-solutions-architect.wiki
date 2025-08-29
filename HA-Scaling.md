@@ -10,10 +10,10 @@
 - GENEVE protocol
 - point user to GWLB
 
-##ALB vs NLB
+## ALB vs NLB
 
 ### ALB
-HTTP/S
+Supported Protocols: HTTP/S, gRPC
 Read Req
 L7 Health Checks
 Rules where to direct traffic
