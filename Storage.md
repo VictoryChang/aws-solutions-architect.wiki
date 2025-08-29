@@ -74,6 +74,7 @@
 - Dedicated Network: on by default
 - You can modify it while it is being used
 - Data Lifecycle manager manages the creation, retention, and deletion of snapshots
+- Account has an "enable EBS encryption/region"
 
 # EFS
 - Linux Only (POSIX)
