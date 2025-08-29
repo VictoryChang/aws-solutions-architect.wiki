@@ -34,7 +34,7 @@
 - 24 hour default hold
 - Scales with shards (1MB in/2MB out)
 - Records: 1MB
-- Target: S3, RedShift, DynamoDB, EMR, Firehose
+- Target: S3, RedShift, DynamoDB, EMR, Firehose, Lambda
 
 # Firehose
 - Near real-time (~60)
