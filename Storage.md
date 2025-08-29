@@ -73,6 +73,7 @@
   - encryption/decryption is done on host, so no performance loss on EC2
 - Dedicated Network: on by default
 - You can modify it while it is being used
+- Data Lifecycle manager manages the creation, retention, and deletion of snapshots
 
 # EFS
 - Linux Only (POSIX)
