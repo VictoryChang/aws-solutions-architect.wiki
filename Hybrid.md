@@ -71,3 +71,12 @@ login: Directory, managed, custom (lambda, api gw)
 public: sftp
 vpc/internet: sftp/ftps, dx/vpn
 vpc internal: sftp, ftp, ftps, cx,vpn
+
+# Application Discovery
+- get information about you on-prem resources (agent and no agent)
+- utilization and resource map
+
+# Application Migration
+- lift and shift
+- continuously replicates to AWS services
+- can do a cutover to production
