@@ -1,8 +1,18 @@
+# KMS
+- symmetric and assymetric keys
+- keys stay FIPS 140-2 (L2) compliant
+- encrypts 4KB
+- data encryption keys store > 4KB
+- keys have resource policies for role separation (granting and encrypt/decrypt)*
+
+
 # Parameter store
 - hierarchy and versioning
+- Cost effective, free for 10,000?
 
 # Secrets Manager
 - secrets/rotation/integration with services
+- Has additional costs
 
 # CloudHSM
 - like KMS
