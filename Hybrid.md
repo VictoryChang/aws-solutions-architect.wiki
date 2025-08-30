@@ -24,14 +24,15 @@
 - DX is not owned by AWS, they just have equipment there
 - Uses BGP
 
-
 # Directory
 - aws managed
 - Deploy multi-AZ to get HA
-- workspaces needs this
-- simple: just AWS, 500 to 5000 users
-- managed Microsoft AD: AWS and on Prem
-- AD Connector" proxy to AD on-prem, nothing on Cloud
+- Workspaces needs this
+- Note: Windows Only
+- Three types
+  - Windows: Join an AWS one with on--prem and establish a trust between them (supports MFA)
+  - Connector: Proxy to an AD on-prem
+  - Simple: Just create one on AWS
 
 # Data Sync
 - move data into OR out of AWS (keeps metadata)
@@ -41,10 +42,6 @@
 - scalable, compression, encryption
 - AWS S3, EFS, FSx
 - Can schedule and run incremental
-
-
-# FSX Windows (hold)
-# FSx Lustre (hold)
 
 # Storage Gateway - Volume
 - iSCSI (raw block)
@@ -63,14 +60,13 @@
 - library -> S3, shelf -> Glacier
 - historical backups
 
-# Transfer Policy
+# Transfer Family
 - to and from S3/EFS
 - FTPS, FTP, SFTP (SSH)
-login: Directory, managed, custom (lambda, api gw)
-
-public: sftp
-vpc/internet: sftp/ftps, dx/vpn
-vpc internal: sftp, ftp, ftps, cx,vpn
+- login: Directory, managed, custom (lambda, api gw)
+- public: sftp
+- vpc/internet: sftp/ftps, dx/vpn
+- vpc internal: sftp, ftp, ftps, cx,vpn
 
 # Application Discovery
 - get information about you on-prem resources (agent and no agent)
