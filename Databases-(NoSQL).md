@@ -61,7 +61,7 @@ automated snapshots (1 day, hold for 35 days) or manual
 source: Firehose, DMS
 
 
-## Consistency
+## Consistency?
 - 3AZ, one node is leader
 - replication (ms) is eventually consistent
 - strongly consist: read the leader node
