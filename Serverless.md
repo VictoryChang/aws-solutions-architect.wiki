@@ -84,7 +84,7 @@
 # API Gateway
 - cache (on stage), can be encrypted
 - cognito user pool/lambda
-- edge: uses Cloudfront network
+- edge: uses Cloudfront network (therefore needs us-east-1 cert).
 - region: one region
 - private: inside your VPC
 - max: 29 seconds
