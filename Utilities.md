@@ -18,4 +18,3 @@
 
 # Proton
 - Cloudformation at a management level that can be extended by development teams
-- 
