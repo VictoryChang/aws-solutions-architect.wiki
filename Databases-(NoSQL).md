@@ -14,7 +14,6 @@
 - Transactions: DynamoDB+NoSQL + ACID
 - Has auto-scaling
 
-
 ## DynamoDB DAX
 - millisecond to microsecond
 - install SDK
@@ -32,6 +31,7 @@
 - strongly consistent only on writer
 - replica (within a second)
 - Global HA/ Global DR
+- requires: Streams to be enabled
 
 ## Streams/Triggers
 - "trigger architecture"
