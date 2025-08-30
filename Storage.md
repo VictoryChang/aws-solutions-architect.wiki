@@ -93,3 +93,6 @@
 # FSx for Lustre
 - high performance, parallel file system for hot data
   - use case: ML workloads
+
+# FSx for NetAPP ONTAP
+- can consolidate windows (SMB) and linux (NSF) storage
