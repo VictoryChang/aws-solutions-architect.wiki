@@ -18,3 +18,10 @@
 
 # Proton
 - Cloudformation at a management level that can be extended by development teams
+
+# Backups
+- purpose: manage/automate backups for many AWS services to S3
+- create a backup plan (config), can backup across regions and accounts
+- manual/automated
+- control with tags
+- vault lock: WORM on backup (including root)
