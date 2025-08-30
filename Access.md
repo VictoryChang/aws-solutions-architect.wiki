@@ -45,6 +45,6 @@
 
 # Active Directory
 - Three types
-  - Windows: Join an AWS one with on--prem and establish a trust between them
+  - Windows: Join an AWS one with on--prem and establish a trust between them (supports MFA)
   - Connector: Proxy to an AD on-prem
   - Simple: Just create one on AWS
