@@ -57,6 +57,7 @@
 - Capacity Reservations: reserved compute capacity in an AZ to ensure that it is available for a critical workload/migration
 - Limits: On-Demand vCPU/region (submit request)
 - Can set EBS don't delete on the root volume itself (directly on EBS)
+- Pay for Hibernating time and Reserved Instances (even when terminated)
 
 ## Enhanced Networking
 - Elastic Network Adapter
