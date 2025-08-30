@@ -48,7 +48,7 @@
 - global: diff partition/sort, max 20, own RCU/WCU, create anytime
 
 
-## Redshift
+# Redshift
 - PB data warehoyse
 - OLAP (online analytical processing) - column base
 - spectrum - can query S4 directly
@@ -65,3 +65,4 @@ source: Firehose, DMS
 - 3AZ, one node is leader
 - replication (ms) is eventually consistent
 - strongly consist: read the leader node
+
