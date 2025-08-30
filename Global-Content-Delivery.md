@@ -29,6 +29,7 @@
 - for CloudFront/ACM, not EC@
 - regional
 - for CloudFront, this must be us-east-1
+- Will inform eventbridge when certs are about to expire (i.e. 30 days)
 
 # Local Zones:
 - for low latency
