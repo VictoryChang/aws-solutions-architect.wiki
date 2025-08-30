@@ -13,6 +13,7 @@
 - Limits: Users (5000), Group for 1 User (10), Groups (300), Users in one group (infinite)
 - Has a certificate store (store SSL/TLS certs for regions that don't have ACM)
 
+
 # Budgets
 - Cost Anomaly Detection (ML) - find outliers
 
@@ -34,3 +35,10 @@
 - Drift: set up notifications when a configuration change has occurred
   - Example: Account had moved to another OU
   - Purpose: Compliance/Governance
+
+
+
+# Identity Center
+- SSO for active directory (cloud, etc), using okta, etc
+- log into multiple accounts using a single authn
+- permissions to customize access are called `permission sets`
