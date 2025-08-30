@@ -43,9 +43,10 @@
 - OS, containers, reachability, packages (requires agent), CVE, CIS, AWS Security best practices
 - Calls out bad practices
 
-# GuardDuty (Account Logs)
+# GuardDuty (Account Logs, VPC Flow Logs, CLoudtrail events)
 - multi-account
 - DNS, Flow Log, CloudTrail, Suspicious S3 activity
+- Sends findings to EventBridge
 
 # WAF
 - L7
