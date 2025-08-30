@@ -62,7 +62,7 @@
 - ACU is from AWS's Pool
 - Proxy Fleet: AWS's compute that talks with ACU
 - Can pause after N minutes
-- each ACU is 2GiB of memory
+- each ACU is approx. 2GiB of memory
 - Can automatically scale up/down based on load
 
 
