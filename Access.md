@@ -1,6 +1,6 @@
 # IAM
 - Deny, Allow, Deny
-- Users: max 5000/acct, max: 10 Groups
+- Limits: Users (5000), Group for 1 User (10), Groups (300), Users in one group (infinite)
 - Role: trust policy, permission policy
   - can be used for external access via assume role
 - Password Policies
@@ -10,7 +10,6 @@
 - Permission Boundaries: Maximum permissions for users and roles
 - Assume Role: Gives up your current Role
 - Policies: (S3, SQS, SNS, Lambda): A condition to give you permission
-- Limits: Users (5000), Group for 1 User (10), Groups (300), Users in one group (infinite)
 - Has a certificate store (store SSL/TLS certs for regions that don't have ACM)
 
 
