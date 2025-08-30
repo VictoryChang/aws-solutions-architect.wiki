@@ -34,7 +34,8 @@
 - AD Connector" proxy to AD on-prem, nothing on Cloud
 
 # Data Sync
-- needs agent on prem(NFS/SMB)
+- move data into OR out of AWS
+- needs agent on prem (NFS/SMB)
 - data validation
 - scalable, compression, encryption
 - AWS #3, EFS, FSx
