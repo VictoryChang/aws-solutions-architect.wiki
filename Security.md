@@ -4,6 +4,8 @@
 - encrypts 4KB
 - data encryption keys store > 4KB
 - keys have resource policies for role separation (granting and encrypt/decrypt)*
+- Multiregion Key: Copies a key to another version (primary + replicas)
+  - Only for Global Encrypt/Decrypt, Dynamo, Aurora
 
 
 # Parameter store
