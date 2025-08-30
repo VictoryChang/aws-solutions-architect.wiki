@@ -80,3 +80,7 @@ vpc internal: sftp, ftp, ftps, cx,vpn
 - lift and shift
 - continuously replicates to AWS services
 - can do a cutover to production
+
+# VMWare
+- used to extend your VMWare cloud solution with AWS or migrate it to AWS entirely
+- good for disaster recovery
