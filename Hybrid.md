@@ -34,7 +34,8 @@
 - AD Connector" proxy to AD on-prem, nothing on Cloud
 
 # Data Sync
-- move data into OR out of AWS
+- move data into OR out of AWS (keeps metadata)
+- Has incremental/scheduling
 - needs agent on prem (NFS/SMB)
 - data validation
 - scalable, compression, encryption
