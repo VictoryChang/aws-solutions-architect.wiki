@@ -43,7 +43,8 @@
 - log into multiple accounts using a single authn
 - permissions to customize access are called `permission sets`
 
-# Active Directory
+# Directory Services
+- Note: Windows Only
 - Three types
   - Windows: Join an AWS one with on--prem and establish a trust between them (supports MFA)
   - Connector: Proxy to an AD on-prem
