@@ -58,6 +58,7 @@
 - leader node (orchestrate) and worker nodes
 - enhanced VPC routing
 - automated snapshots (1 day, hold for 35 days) or manual
+  - can be copied to another region
 - source: Firehose, DMS
 
 
