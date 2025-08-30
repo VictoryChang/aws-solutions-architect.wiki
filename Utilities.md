@@ -23,5 +23,5 @@
 - purpose: manage/automate backups for many AWS services to S3
 - create a backup plan (config), can backup across regions and accounts
 - manual/automated
-- control with tags
+- select resources with tags or physical items (i.e. tables in dynamodb)
 - vault lock: WORM on backup (including root)
