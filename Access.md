@@ -26,9 +26,10 @@
 - create resources once at an account or Organization level and share it with other accounts
 
 # Control Tower
-- Organizations (Account Factory, SCP)
+- Organizations (Account Factory)
 - SSO
-- Config (mandatory, recommended, optional)
+- Preventative Guardrail: SCP
+- Detective Guardrail: Config (mandatory, recommended, optional)
 - CloudTrail
 - Drift: set up notifications when a configuration change has occurred
   - Example: Account had moved to another OU
