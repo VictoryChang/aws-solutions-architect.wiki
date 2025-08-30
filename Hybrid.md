@@ -39,7 +39,7 @@
 - needs agent on prem (NFS/SMB)
 - data validation
 - scalable, compression, encryption
-- AWS #3, EFS, FSx
+- AWS S3, EFS, FSx
 - Can schedule and run incremental
 
 
