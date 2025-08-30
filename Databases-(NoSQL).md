@@ -55,10 +55,10 @@
 - federated query - from other databases
 - server-based
 - one AZ, High performance (replicates 1 node)
-leader node (orchestrate) and worker nodes
-enhanced VPC routing
-automated snapshots (1 day, hold for 35 days) or manual
-source: Firehose, DMS
+- leader node (orchestrate) and worker nodes
+- enhanced VPC routing
+- automated snapshots (1 day, hold for 35 days) or manual
+- source: Firehose, DMS
 
 
 ## Consistency?
