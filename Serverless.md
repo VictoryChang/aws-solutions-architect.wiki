@@ -61,6 +61,7 @@
 - user pool: sign in -> JWT - that's it
 - identity pool: temp aws credentials, guests, federated identity (swap)
 - user pool can feed into identity pool
+- option to enable MFA for multifactor authentication
 
 # Glue
 - Serverless ETL
