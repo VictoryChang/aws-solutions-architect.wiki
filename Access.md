@@ -42,3 +42,9 @@
 - SSO for active directory (cloud, etc), using okta, etc
 - log into multiple accounts using a single authn
 - permissions to customize access are called `permission sets`
+
+# Active Directory
+- Three types
+  - Windows: Join an AWS one with on--prem and establish a trust between them
+  - Connector: Proxy to an AD on-prem
+  - Simple: Just create one on AWS
