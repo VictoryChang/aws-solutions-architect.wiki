@@ -62,6 +62,7 @@
   - standard (30 day min)
   - IA/One Zone IA -> Glacier requires 30 days -> Glacier
   - No One Zone IA -> Glacier Instant Retrieval
+  - Can set for deletion
 
 # EBS
 - Only one AZ; Can create and transfer snapshots regionally (S3) and cross-region
