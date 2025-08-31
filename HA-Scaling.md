@@ -43,5 +43,5 @@ Has optional access logs
 - self-healing 1:1:1
 - can use LB health checks
 - user more smaller instances
-- queues: ApproximateNumberOfMessagesVisible
+- queues: ApproximateNumberOfMessagesVisible, CPUUtilization (standard), ApproximateAgeOfOldestMessage (to meet time-sensitive tasks)
 - you can temporarily pause scaling
