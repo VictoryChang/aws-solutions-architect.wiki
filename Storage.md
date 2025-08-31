@@ -82,7 +82,7 @@
 - For HA: Create one per VPC
 - General Purpose / Max I/O
 - Bursting* / Provisioned
-- Storage: Standard, Infrequent Access
+- Storage: Standard, Infrequent Access, Archive (no delete)
 - Lifecycles
 
 # AWS Backup:
