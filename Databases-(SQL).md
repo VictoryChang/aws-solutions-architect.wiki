@@ -8,9 +8,7 @@
   - backup snapshots go to S3
   - auto failover to secondary
   - 60-120s failover
-- Enhanced Monitoring
-  - monitor OS of DB in real-time
-
+- Enhanced Monitoring: monitor OS of DB in real-time
 - Multi-AZ Cluster
   - 1 writer, 2 readers (sync)
   - Endpoints:
@@ -18,13 +16,12 @@
     - reader: writer + readers
     - instance: one per instance
   - 35s failover + transactions
-
 - Backup and Restore
   - backed by S3 (regionally available)
   - full, then incremental
   - manual or automated (35 day, 5min PIT)
   - authn stays the same
-
+- Has storage autoscaling if you enable it
 
 - RDS Custom: for MSSQL/Oracle, you get the underlying EC2 and OS
 - RDS Proxy
