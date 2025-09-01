@@ -14,13 +14,13 @@
   - Simple: Just create one on AWS
 
 # Data Sync
-- move data into OR out of AWS (keeps metadata)
+- Move data: on-prem ↔ AWS, AWS ↔ on-prem,  or AWS ↔ AWS
+- Retains metadata
 - Has incremental/scheduling
 - needs agent on prem (NFS/SMB)
 - data validation
 - scalable, compression, encryption
 - AWS S3, EFS, FSx
-- Can schedule and run incremental
 
 # Storage Gateway
 - Extending your on-prem storage with AWS
