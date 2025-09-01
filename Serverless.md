@@ -32,6 +32,18 @@
 - rules > match event > target
   - use case: target can be creating ECS tasks
 - cron
+- Cronjob scheduling
+- Reacts to events that come onto the default event bus
+- sources -> destinations
+- There is a partner event bus
+- Can archive and review again
+- All of the information comes in as JSON
+- Define policies to say who can write to the event bus
+  - Includes other AWS accounts
+  - Can listen to cloud trail
+- You put messages on a queue, it stays there until it expires, consumers can choose what they want to hear
+- use case: decoupling
+
 
 # Kinesis Data Streams
 - Real-time (~200ms)
@@ -105,3 +117,10 @@
 
 # OpenSearch
 - dashboard
+
+# QuickSight
+- BI
+- Enterprise version allows you to hide columns
+- Reads from AWS Databases, SaaS, JDBC, Excel, CSV
+- If you use your files, you can do some additional computing with SPICE
+- Concept of Users (standard), Groups (enterprise) and share dashboards with them
