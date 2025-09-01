@@ -17,7 +17,9 @@
 - `Instance Scheduler on AWS`: automate the stop/start of EC2, ASG, and RDS services - ie Business Hours only
 
 # Proton
+- for containers and serverless: lambda, ECS, EKS, Fargate
 - Cloudformation at a management level that can be extended by development teams
+- consistent, automated deployments, compliance, observability
 
 # Backups
 - purpose: manage/automate backups for many AWS services to S3
