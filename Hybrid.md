@@ -32,26 +32,14 @@
 | Tape         | - Sequential <br> - iSCSI <br> - Local cache <br> - Library -> S3, Shelf -> Glacier <br> - Historical backups |
 
 
-# Transfer Family
-- to and from S3/EFS
-- FTPS, FTP, SFTP (SSH)
-- login: Directory, managed, custom (lambda, api gw)
-- public: sftp
-- vpc/internet: sftp/ftps, dx/vpn
-- vpc internal: sftp, ftp, ftps, cx,vpn
 
-# Application Discovery
-- get information about you on-prem resources (agent and no agent)
-- utilization and resource map
+**Transfer Family**: Users (AD, Managed, Custom-APIGW/Lambda) > FTPS, FTP, SFTP > S3/EFS
 
-# Application Migration
-- lift and shift
-- continuously replicates to AWS services
-- can do a cutover to production
+**Application Discovery**: Get utilization and resource map about you on-prem resources (agent and no agent)
 
-# VMWare
-- used to extend your VMWare cloud solution with AWS or migrate it to AWS entirely
-- good for disaster recovery
+**Application Migration**: lift and shift, continuously replicates to AWS services, can do a cutover to production
+
+**VMWare**: used to extend your VMWare cloud solution with AWS or migrate it to AWS entirely; good for disaster recovery
 
 
 # Site-to-Site VPN / Direct Connect
