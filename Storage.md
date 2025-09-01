@@ -91,9 +91,6 @@
 - plans, frequency, etc
 - sources, destinations, locks
 
-# FSx for Lustre
-- high performance, parallel file system for hot data
-  - use case: ML workloads
-
-# FSx for NetAPP ONTAP
-- can consolidate windows (SMB) and linux (NSF) storage
+# FSx - you rent a file server from AWS that is used for specific purposes
+- FSx for Lustre: high performance, parallel file system for hot data // use case: ML workloads
+- FSx for NetAPP ONTAP: can consolidate windows (SMB) and linux (NSF) storage
