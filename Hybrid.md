@@ -52,4 +52,10 @@
 | Network Path         | Public Internet                                           | No internet                                                                     |
 | Types                | Static: add static routes<br>Dynamic: (requires BGP), let BGP handle this for you |                                                                                |
 | Route Propagation    | If enabled, will modify the route tables for you                                 | Uses BGP                                                                        |
-| Ownership            |                                                                                  | AWS just has equipment at DX 
+| Ownership            |                                                                                  | AWS just has equipment at DX |
+
+
+
+- Snowball
+  - You get a physical device that is storage (have AWS move data for you) or compute optimized (run computations in remote locations
+  - Use case: Snowball -> S3 (standard) -> (lifecycle policies) -> S3 Glacier. You cannot go from Snowball to Glacier directly
