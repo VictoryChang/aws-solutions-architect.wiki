@@ -16,6 +16,18 @@
 - server name indication (different routes)
 - Origin Access Identity: ie lock S3 bucket so only cloudfront can access the content
   - Optional: signed Cookie/URL to expose private content
+- CDN
+- Edge cache with TTL - Global
+- DDoS protection
+- Geo-restriction: you can allow or deny a list of countries
+- Cost: different based on where you are pulling out data
+- Selecting edge locations:
+  - all
+  - 200: remove most expensive
+  - 100: only use least expensive
+- Cache invalidation
+- Can connect to S3, VPC, HTTP (using something called OAC)
+- use case: front a S3 bucket website with no access to the web
 
 ## Lambda@Edge
 - lightweight python/Node.JS
