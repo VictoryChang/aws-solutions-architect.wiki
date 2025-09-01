@@ -5,7 +5,6 @@
   - can be used for external access via assume role
 - Password Policies
 - Audit: Credential Reports / Last Access
-- Policy: [Sid]: [Effect] [Principal] [Action] [Resource] [Condition]
 - Policy conditions: aws:SourceIP, aws:RequestedRegion, ec2:ResourceTag, aws:MultifactorAuthPresent, aws:principalOrgID
 - Permission Boundaries: Maximum permissions for users and roles
 - Assume Role: Gives up your current Role
