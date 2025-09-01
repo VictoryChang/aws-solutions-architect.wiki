@@ -74,7 +74,6 @@
   - cluster: same server
   - spread different server, diff az
   - partition: different rack?
-- capacity reservation: taxi at your door (you pay)
 
 ## Enhanced Networking
 - Elastic Network Adapter
