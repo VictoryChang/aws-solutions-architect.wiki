@@ -53,7 +53,10 @@
 - Batches and runs 1MB/60s before sending
 - use case: Change the format of the data that is extracted
 
-# Kinesis Data Analytics
+# Managed Apache Flink
+- Old name: Kinesis Data Analytics
+- Reads real-time data from Kinesis Data Streams and Managed Kafka
+- Cannot read from data firehose
 - Realtime (SQL)
 - Source: Data Stream, Firehose, S3
 - Target: Firehose, Lambda, Data Stream
