@@ -37,9 +37,7 @@
 - It’s recommended that we first turn off all underlying automated processes (and take a snapshot)
 - Replication: Read Replicas (async), Multi-AZ (sync)
 - Only on-demand backups can be held infinitely, automated ones last for 35 days
-- Backups
-  - manual (can keep forever) and automated (expire)
-  - use case: save database cheaper than just stopping an RDS instance. Just restore it later.
+- Backups: save database cheaper than just stopping an RDS instance. Just restore it later.
 
 # Aurora
 - uses: SSD by default (high IOPS, low latency)
