@@ -51,7 +51,6 @@
 - Sends findings to EventBridge
 
 # WAF
-- L7
 - SQL Injection/ Cross-site scripting/
 - allow/block geographic locations
 - for: CloudFront, ALB, AppSync, APIGW
@@ -60,6 +59,12 @@
 - max 1500 points compleity to define rules
 - rule groups
 - rate-based rules: rate-limit the number of calls an IP can make per some time (ex: 100 calls/5 mins)
+- Protect Layer 7
+- Target: ALB, API Gateway, CloudFront, AppSync GraphQL API, Cognitio User pool
+- Use cases: Rules: set IPs (10,000), protect SQL injection, xss- scripting, limit size of messages, block countries, rate-limit (prevent ddos)
+- Rule Group: a group of Rules you can reuse
+- AWS/3rd party created rules exists
+
 
 # Shield
 - L3/L4
