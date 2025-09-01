@@ -3,11 +3,10 @@
 - full mesh
 - peering works with other transit gateways
 
-# Directory
-- aws managed
+# Directory Services
+- aws managed Windows Directory Service
 - Deploy multi-AZ to get HA
 - Workspaces needs this
-- Note: Windows Only
 - Three types
   - Windows: Join an AWS one with on--prem and establish a trust between them (supports MFA)
   - Connector: Proxy to an AD on-prem
