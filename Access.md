@@ -16,10 +16,12 @@
 - Cost Anomaly Detection (ML) - find outliers
 
 # Organizations
-- Management account
+- Management account (payer)
+- OU 
 - Add/Create accounts and role switch
-- Service control policies
+- Service control policies - except management
 - Cloudtrail to S3/CloudWatch Logs
+- Tagging policies
 
 # Resource Access Manager (RAM)
 - create resources once at an account or Organization level and share it with other accounts
