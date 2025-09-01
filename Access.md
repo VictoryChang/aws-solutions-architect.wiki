@@ -41,3 +41,8 @@
 - log into multiple accounts using a single authn
 - permissions to customize access are called `permission sets`
 
+
+# Trusted Advisor
+  - Account-level recommendations
+  - Get full access to 6 categories with a business support
+  - Standard has Service Limits and some Security
