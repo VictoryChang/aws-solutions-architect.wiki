@@ -7,12 +7,15 @@
 
 # Gateway Load Balancer
 - Run and scal 3rd party security products
-- GENEVE protocol
+- GENEVE 6081 Port
 - point user to GWLB
+- L3
+- You get to send traffic to another EC2 first (i.e. Extra firewall)
 
 ## ALB vs NLB
 
 ### ALB
+- Original caller: X-Forwarded-* headers
 - Supported Protocols: HTTP/S, gRPC
 - Read Req
 - L7 Health Checks
@@ -28,6 +31,11 @@
 - Low level health checks
 - Gives static IP
 - unbroken E2E encryption
+- TCP/UDP
+- One IP per AZ
+- Health Check: TCP/HTTP/HTTPS
+- Just routes Ip/PORT
+- Extreme performance
 
 # ASG
 - min, desired, max
