@@ -41,6 +41,30 @@
 - Access Logs: write logs to another S3 bucket
 - S3 Events: notify SNS, SQS, Lambda, and/or EventBridge (use SNS/SQS trust policies)
   - You can only send events to one target (SNS, SQS, Lambda) per bucket
+- Multipart upload: required for > 5GB
+- Replication is available (cross az too)
+- Multipart upload: required for > 5GB
+- Replication is available (cross az too)
+- 11 9's durability
+- When an action is done to a bucket, you can inform SNS, SQS, Lambda, and Eventbridge.
+  - These need to grant the S3 bucket permission to publish a message.
+- You can have a requester pay to get objects from you S3 bucket
+- `MFA Delete`: Requires versioning enabled. Prevents anyone from deleting old versions of objects and turning off versioning (CLI Only) 
+- Express One Zone: Directory located in a single availability zone. For increased performance (lower latency), but at the tradeoff of availability. 
+  - It's purpose is to be used with latency-sensitive applications like running AI/ML
+- CORS
+- Encryption: SSE-S3, SSE-KMS (can rotate), SSE-C, Client
+- In-Transit: You can require HTTPS using bucket policy
+- Policy to enfore encryption with KMS, S3, or Customer key
+- Presigned URLS (get, put) temporarily
+- Server access logs (requires long delay)
+- CORS
+- S3 Object Lambda: get an endpoint, runs a lambda before writing to S3
+  - use case: redact PII
+- Access Points: Grant users specific directories/objects, simplifying bucket policies
+- Object Lock:
+  - Glacier
+  - Standard: compliance (no one can delete), governance (some can delete), Legal Hold (regardless of retention)
 
 
 ## Storage Classes
@@ -76,6 +100,11 @@
 - You can modify it while it is being used
 - Data Lifecycle manager manages the creation, retention, and deletion of snapshots
 - Account has an "enable EBS encryption/region"
+- general, iops, hdd (throughput, cold), Nitro (>32,000 IOPS)
+- Snapshots: Archive (75% Cheaper), Recycle Bin (1 Day-1 Year), Fast Restore ($$$)
+- Unencrypted to Encrypted:
+-   vol x -> snap x -> copy snap * -> create volume *
+-   vol * -> snap x -> create volume *
 
 # EFS
 - Linux Only (POSIX)
@@ -84,6 +113,17 @@
 - Bursting* / Provisioned
 - Storage: Standard, Infrequent Access, Archive (no delete)
 - Lifecycles
+- Expensive: 3x vs EBS (but you can save with lifecycle policies)
+- Spans across multiple AZs
+- Gets an SG
+- Linux only
+- Different performance types
+  - Elastic scales automatically (default)
+  - Bursting
+  - Provisioned 
+- Three storage types: Standard, IA, and Archive
+- Lifecycle policies can move data automatically, and back to Standard (when used)
+- Types: Standard (multi-az, prod) / One ZOne (Dev, with backups)
 
 # AWS Backup:
 - Multi-account and Multi-region
