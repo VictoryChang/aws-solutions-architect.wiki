@@ -39,6 +39,12 @@
 - Default: S3
 - Define rules to mention if Compliant or not Compliant
 - Could remediate with Lambda and SSM
+- Compliance to view what's happening (just insights, and what's happening)
+- Per region
+- Example: Get the number of security groups that have SSH open to the public internet
+- If triggered, can send to SNS or EventBridge
+- Prebuilt rules and custom rules
+- Can use SSM Automation to remediate some issues (retries available)
 
 # Macie (S3)
 - Discover and protect data in S3
@@ -83,6 +89,12 @@
 - Simplify WAF and maintenance across multiple accounts
 - Apply consistently over these accounts
 - Works with: WAF/Shield Advanced/Security Groups
+
+
+# Network Firewall
+- Protects L3-L7 of entire VPC level
+- Uses Gateway Load Balancer underneath
+- use cases: filter traffic, inspect flows (for threats)
 
 
 
