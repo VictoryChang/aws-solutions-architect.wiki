@@ -61,7 +61,7 @@
 - good for disaster recovery
 
 
-# Connecting On-Premise to AWS
+# Site-to-Site VPN / Direct Connect
 | Feature / Aspect     | Site-to-Site VPN                                                                 | Direct Connect                                                                 |
 |----------------------|----------------------------------------------------------------------------------|--------------------------------------------------------------------------------|
 | Purpose              | Software-based                                                                   | Physical connection                                                             |
