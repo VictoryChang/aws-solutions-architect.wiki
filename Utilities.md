@@ -27,3 +27,6 @@
 - manual/automated
 - select resources with tags or physical items (i.e. tables in dynamodb)
 - vault lock: WORM on backup (including root)
+
+# EMR
+- for processing large amounts of data using Apache tools (in a cluster)
