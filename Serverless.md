@@ -36,9 +36,14 @@
 # Kinesis Data Streams
 - Real-time (~200ms)
 - 24 hour default hold
-- Scales with shards (1MB in/2MB out)
+- 1 shard = 1 MB/S Write, 2 MB/S read (scales with shards)
 - Records: 1MB
 - Target: S3, RedShift, DynamoDB, EMR, Firehose, Lambda
+- retain up to one year
+- producer/consumer
+- type: provisioned (choose shards) or on-demand
+- Partion key for ordering
+
 
 # Firehose
 - Near real-time (~60)
