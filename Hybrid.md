@@ -3,27 +3,6 @@
 - full mesh
 - peering works with other transit gateways
 
-# Site-to-Site VPN
-- Connect AWS to On-prem
-- HA only if you configure it (need multiple VGW and CGW)
-- Less than 1 Hour, all software
-- Connects a Virtual Private Gateway with a Customer Gateway
-- VPN: 2 tunnels is 1.25GB/s max
-- Goes across public internet (hops!)
-- backup for (or used with) direct connect
-- Types:
-  - Static: add static routes for aws and on-prem communicate
-  - Dynamic: (requires BGP), let BGP handle this for you
-- Route Propagation: if enabled, will modify the route tables for you 
-
-# Direct Connect
-- physical connection to connect to most AWS public (public VIF) and private services (private VIF)
-- Business -> AWS DX -> 3rd DX -> AWS
-- Takes weeks to months
-- No internet
-- DX is not owned by AWS, they just have equipment there
-- Uses BGP
-
 # Directory
 - aws managed
 - Deploy multi-AZ to get HA
