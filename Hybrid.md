@@ -24,6 +24,7 @@
 
 # Storage Gateway
 - Extending your on-prem storage with AWS
+
 | Gateway Type | Key Features / Notes                                                                 |
 |--------------|-------------------------------------------------------------------------------------|
 | Volume       | - iSCSI (raw block) <br> - Storage mode is on-prem <br> - Cache mode: extend datacenter because storage is on AWS, cache is on-prem <br> - EBS |
