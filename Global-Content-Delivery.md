@@ -3,6 +3,7 @@
 - only supports TCP/UDP
 - no cache
 - hide everything behind two static IPs
+- Health checks can be used to route to healthy
 
 # CloudFront
 - Caches static and dynamic (?name=jeff) content
