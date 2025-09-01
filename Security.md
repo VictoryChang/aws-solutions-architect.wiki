@@ -69,6 +69,8 @@
 
 # Firewall Manager
 - Simplify WAF and maintenance across multiple accounts
+- Apply consistently over these accounts
+- Works with: WAF/Shield Advanced/Security Groups
 
 
 
