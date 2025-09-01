@@ -93,3 +93,5 @@
 - private: inside your VPC
 - max: 29 seconds
 
+# OpenSearch
+- dashboard
