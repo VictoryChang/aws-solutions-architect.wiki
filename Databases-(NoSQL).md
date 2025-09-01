@@ -13,6 +13,19 @@
 - backup: on demand or 35 day 1 sec granularity
 - Transactions: DynamoDB+NoSQL + ACID
 - Has auto-scaling
+- use cases: can replace ElastiCache, serverless apps
+- Single-digit ms performance
+- Streams for event processing
+- Global table option (where all can be read/write at the same time)
+- Can import and export data to S3 without consuming read/write capacity units
+- Standard/IA
+- Small 400 kb/row (max?)
+- use case: rapidly evolving schema (just add a key)
+- Types: provisioned (choose R/W) or On-demand (more expensive)
+- DAX: cache with microsecond latency
+- Global: write to any table (active-active)
+- Can have TTL column
+- Backup: Anytime within 35 days and recover by creating a new table
 
 ## DynamoDB DAX
 - millisecond to microsecond
@@ -64,9 +77,15 @@
 # Neptune
 - streams
 
-
 ## Consistency?
 - 3AZ, one node is leader
 - replication (ms) is eventually consistent
 - strongly consist: read the leader node
 
+|Database|Purpose|Sources -> Targets|
+|---|---|---|
+|DocumentDB|MongoDB (NoSQL)||
+|ElastiCache|Caching, Leaderboards (sorted sets)|Redis/ValKey/Memcached|
+|Neptune|Graph||
+|Timestream|Time series|IOT/Logs -> QuickSight, SageMaker, Grafana, any JDBC|
+|OpenSearch|ElasticSearch|real-time search, analysis, visualization|
