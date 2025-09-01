@@ -41,7 +41,7 @@
   - meta-data/iam/security-credentials/role-name
   - auto-rotated, so the crdentials are always valid
 - Dedicated: you pay for whole host, no instance charges
-  - One size: # spckets, # cores
+  - One size: # socket, # cores
   - Nitro: you can mix sizes
   - No some AMIs, no RDS, no placement groups
   - Can share with Organization using "Resource Access Manager"
@@ -58,7 +58,9 @@
 - Limits: On-Demand vCPU/region (submit request)
 - Can set EBS don't delete on the root volume itself (directly on EBS)
 - Hibernation can only be turned on during creation
+  - < 60 days, RAM < 150GB
 - Pay for Hibernating time and Reserved Instances (even when terminated)
+- Sizes: general, compute, memory, storage
 
 ## Enhanced Networking
 - Elastic Network Adapter
