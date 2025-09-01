@@ -30,3 +30,13 @@
 
 # EMR
 - for processing large amounts of data using Apache tools (in a cluster)
+
+# Managed Kafka
+- Real-time data streaming with topic (queues) and partitions (scaling)
+- Backed by EBS, keep data as long as you want
+
+# Pinpoint
+  - Send marketing communications with e-mail and text
+# Elastic Beanstalk: just run code
+
+# App2Container: Migrate Java/.NET apps to ECR -> ECS/EKS/AppRunner via CloudFormation
