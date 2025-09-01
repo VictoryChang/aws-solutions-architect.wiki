@@ -80,3 +80,17 @@
 # VMWare
 - used to extend your VMWare cloud solution with AWS or migrate it to AWS entirely
 - good for disaster recovery
+
+
+# Connecting On-Premise to AWS
+| Feature / Aspect     | Site-to-Site VPN                                                                 | Direct Connect                                                                 |
+|----------------------|----------------------------------------------------------------------------------|--------------------------------------------------------------------------------|
+| Purpose              | Software-based                                                                   | Physical connection                                                             |
+| HA                   | Create at least 2 VGW + CGW connections                                          | Create a second direct connect or install a VPN as a backup                     |
+| Setup Time           | Less than 1 hour (software)                 | Takes weeks to months                                                           |
+| Connection Method    | Connects a Virtual Private Gateway with a Customer Gateway                       | Business > 3rd Party DX > AWS DX > AWS                                             |
+| Bandwidth            | VPN: 2 tunnels is 1.25GB/s max                                                   |   1 GiB/10GiB/100GiB                                                                             |
+| Network Path         | Public Internet                                           | No internet                                                                     |
+| Types                | Static: add static routes<br>Dynamic: (requires BGP), let BGP handle this for you |                                                                                |
+| Route Propagation    | If enabled, will modify the route tables for you                                 | Uses BGP                                                                        |
+| Ownership            |                                                                                  | AWS just has equipment at DX 
