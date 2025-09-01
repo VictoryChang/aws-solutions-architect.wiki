@@ -54,7 +54,7 @@
 - Edge-Optimized API GW -> TLS Cert must be in the same region as CloudFront
 - Regional: TLS cert myst be on the same region as the API stage
 
-# Local Zones:
+# Local Zones
 - for low latency
 - ie us-west-2-lax-1a
 - built closer to the customer
