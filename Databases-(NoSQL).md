@@ -81,3 +81,11 @@
 |Neptune|Graph||
 |Timestream|Time series|IOT/Logs -> QuickSight, SageMaker, Grafana, any JDBC|
 |OpenSearch|ElasticSearch|real-time search, analysis, visualization|
+
+
+
+# Elasticache (Memcached)
+- Autodiscovery: Find associated nodes automatically, without you having to hardcode them. Has health checking.
+
+# KeySpaces
+- Managed Apache Cassandra (NoSQL)
