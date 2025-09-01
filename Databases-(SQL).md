@@ -34,7 +34,6 @@
 - It gets an SG
 - Can take snapshots
 - Read replicas: 15 max
-- Custom: for Oracle and SQL Server, you can access the underlying OS and Database. Be careful through,
 - It’s recommended that we first turn off all underlying automated processes (and take a snapshot)
 - Replication: Read Replicas (async), Multi-AZ (sync)
 - Only on-demand backups can be held infinitely, automated ones last for 35 days
