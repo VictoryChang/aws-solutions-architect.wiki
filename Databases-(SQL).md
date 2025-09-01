@@ -72,4 +72,5 @@
 - Schema Conversion Tool
   - Maps one DB schema to another
   - Not for the same type of engine
+- Babelfish: converts SQL queries you write to be compatible with target database
 - Could use Snowball
