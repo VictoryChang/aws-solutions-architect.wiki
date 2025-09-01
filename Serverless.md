@@ -1,13 +1,16 @@
 # Messaging Services
-| Feature / Aspect     | SQS                                                                 | Amazon MQ                                                   |
-|----------------------|---------------------------------------------------------------------|-------------------------------------------------------------|
-| Purpose              | Message queue service (< 256KB per message)                         | Queue for JSM/AMQP/MQTT/OpenWire/STOMP                      |
-| Usage                | Use cases: decoupling, reduce throttling                            | For migration (use SNS/SQS for new apps)                    |
-| HA                   | Both producers and consumers can be in ASG                          |                                                             |
-| Bandwidth / Limits   | Standard (infinite), FIFO (300/s, 3000/s if batched)                |                                                             |
-| Polling              | Short/long polling*                                                 |                                                             |
-| Retention / Timeout  | Retained for 4 days by default, up to 14 days; visibility timeout   |                                                             |
-| Ownership / Access   | Queue policies allow other accounts                                 | Private VPC support only  
+
+**Amazon MQ**: Migrate existing MQs using JSM/AMQP/MQTT/OpenWire/STOMP   
+
+**SQS**:
+- Purpose: Message queue service (< 256KB per message)
+- Use cases: decoupling, reduce throttling
+- HA: Both producers and consumers can be in ASG
+- Bandwidth / Limits: Standard (infinite), FIFO (300/s, 3000/s if batched)
+- Polling: short/long polling (prefer: long)
+- Retention / Timeout: Retained for 4 days by default, up to 14 days; visibility timeout
+- Ownership / Access: Queue policies allow other accounts
+
 
 
 # Lambda
