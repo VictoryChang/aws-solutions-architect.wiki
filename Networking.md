@@ -27,6 +27,10 @@
   - Uses PrivateLink
   - You get a DNS
 - Network Firewall: VPC level security
+- Egress Internet Gateway: NAT Gateway for IPv6 that can only go out
+- Traffic Mirroring
+  - Capture traffic from a source ENI (ie EC2) and sends it to another ENI or NLB
+  - use case: content verification, threat evaluation, and troubleshooting
 
 # Subnets
 - Reserved CIDRS
