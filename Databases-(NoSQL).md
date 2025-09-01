@@ -61,6 +61,9 @@
   - can be copied to another region
 - source: Firehose, DMS
 
+# Neptune
+- streams
+
 
 ## Consistency?
 - 3AZ, one node is leader
