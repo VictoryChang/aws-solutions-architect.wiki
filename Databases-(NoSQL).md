@@ -56,7 +56,7 @@
 # Redshift
 - PB data warehoyse
 - OLAP (online analytical processing) - column base
-- spectrum - can query S4 directly
+- spectrum - can query S3 directly
 - federated query - from other databases
 - server-based
 - one AZ, High performance (replicates 1 node)
