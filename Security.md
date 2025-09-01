@@ -15,8 +15,12 @@
 # Secrets Manager
 - secrets/rotation/integration with services
 - Has additional costs
+- Secrets Manager
+  - Store credentials and database access here
+  - You can specify a Lambda to autorotate passwords/secrets
+  - You can replicate them to other regions (use case: Fail-safe)
 
-- SSM
+# SSM
   - Session Manager: Connect to an EC2 without SSH
   - Run Command: Run a command on EC2 using above
   - Patch Manager: Run a patch using above
