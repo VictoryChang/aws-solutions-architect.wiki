@@ -13,12 +13,12 @@
 ## ALB vs NLB
 
 ### ALB
-Supported Protocols: HTTP/S, gRPC
-Read Req
-L7 Health Checks
-Rules where to direct traffic
-SSL Offload: HTTPS terminates at ALB, HTTP to target like EC
-Has optional access logs
+- Supported Protocols: HTTP/S, gRPC
+- Read Req
+- L7 Health Checks
+- Rules where to direct traffic
+- SSL Offload: HTTPS terminates at ALB, HTTP to target like EC
+- Has optional access logs
 
 
 ### NLB
