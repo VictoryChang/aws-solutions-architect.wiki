@@ -86,10 +86,14 @@
 
 # ECS
 - container def -> task def (task role) -> service def
-- Two modes:
-- EC2: you manage
-- Fargate: serverless, an ENI is placed in your VPC
-
+- Types: EC2 or Fargate
+  - EC2: you manage
+  - Fargate: serverless, an ENI is placed in your VPC
+- Task Definition: define
+- ALB/NLB
+- Use EFS for multi-az persistence
+- service: long-running
+- task: short-running
 
 # EC2 vs ECS (EC2) vs Fargate
 - containers > ECS
@@ -102,5 +106,8 @@
 
 
 # EKS
+- EC2/Fargate
+- Cloud Agnostic
+- ASG -> Nodes -> Pods
 - can use add-ons like adding/configuring an ALB
 
