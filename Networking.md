@@ -52,6 +52,12 @@
 - ALIAS:
   - naked APEX and domain to service
 - types: public (public & vpc), private (vpc only), split possible
+- Health check for public endpoints
+- 15 global health checkers
+- standard, paren/child health checks
+- For private ones, create an alram and failover using this
+- Geo proximity: route by the closest region + take into consideration a bias
+
 
 ## Route Policies
   - Simple: www A IP(s), returns all of them
