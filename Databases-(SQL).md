@@ -22,15 +22,25 @@
   - manual or automated (35 day, 5min PIT)
   - authn stays the same
 - Has storage autoscaling if you enable it
-
 - RDS Custom: for MSSQL/Oracle, you get the underlying EC2 and OS
 - RDS Proxy
   - Pool of connections behind a new URL
   - Quicker/reuse/low latency
   - abstract away failures (lower by 66%)
   - VPC only
-
 - Enhanced CloudWatch metrics: OS processes and RDS Child processes 
+- Instance size
+- Use io2 for prod, gp3 for demos
+- It gets an SG
+- Can take snapshots
+- Read replicas: 15 max
+- Custom: for Oracle and SQL Server, you can access the underlying OS and Database. Be careful through,
+- It’s recommended that we first turn off all underlying automated processes (and take a snapshot)
+- Replication: Read Replicas (async), Multi-AZ (sync)
+- Only on-demand backups can be held infinitely, automated ones last for 35 days
+- Backups
+  - manual (can keep forever) and automated (expire)
+  - use case: save database cheaper than just stopping an RDS instance. Just restore it later.
 
 # Aurora
 - uses: SSD by default (high IOPS, low latency)
@@ -52,7 +62,38 @@
   - Max 5 secondary regions
 - Restore (new cluster), Backtrack (same cluster)
 - Clone (copy-on-write): only stores the changes to the original data, uses much less storage
+- grows automatically in storage as needed (10GB - 128TB) (shared storage for all)
+- Cloud optimized and works with MySQL and Postgres
+- 15 read replicas (auto scaling is available)
+- Instant failover
+- Stores 6 copies over 3 ads (it uses 4 for writes and three for reads)
+- One master
+- There is a writer endpoint, reader endpoint (kind of like a load balancer)
+- replicate < 1s, dr < 1 min
+- Can go back in time without backups
+- More Expensive, but it can be well worth the cost
+- You can use different size reader and map a subset to custom endpoints
+- Serverless, it does all of the capacity for you based on what you need
+- Encryption: if replica, master first.
+  - To encrypt an unencrypted, you create a snapshot and the restore it as encrypted (like EBS)
+  - Can write audit logs to cloud watch logs
+- Has an ML version
+- Cloning?
+- SQL Server -> TSQL -> BabelFish -> SQL -> Aurora Postgres
+- Aurora Backups
+  - required, can restore to any point in time of backup window.
+  - can restore from a snapshot, from backup in S3 (MySQL), or backup in S3 with another service (for Aurora MySQL)
+  - can clone an aurora database. It uses the same volume first, then makes a copy as it moves forward.
+  - This is much faster than creating and restoring a snapshot
 
+## RDS/Aurora Proxy
+- Connection pooling
+- Fully managed, serverless, high available (AZ)
+- Reduce failover time by 66%, let it do the work for you
+- Just a url change
+- Enforce authentication with IAM (clients need to have the access, ie Lambda)
+- Only accessible from inside the VPC
+- Use case: 100's of Lambdas making quick connections
 
 # Aurora Serverless
 - Capacity Units (0 = paused)
