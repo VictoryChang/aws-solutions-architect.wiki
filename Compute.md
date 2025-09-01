@@ -61,6 +61,21 @@
   - < 60 days, RAM < 150GB
 - Pay for Hibernating time and Reserved Instances (even when terminated)
 - Sizes: general, compute, memory, storage
+- Important Ports: 21 (ftp), 22 (ssh, sftp), 80, 443, and 3389 (rdp, for windows ssh)
+
+- Fleets: combination of spot and on-demand
+- Use SSL/TLS Certs on ALB (in-transit) using ACM
+- Connection Draining: Time for EC2 before it actually terminates (1 to 3600 secs), give enough time your instance needs
+
+- Spot Block: Save for 1-6 Hours
+- You can request this for one time, or persistent (terminate will auto bring back)
+- To terminate: state must be in open, active, or disabled -> close request -> terminate instance
+- dedicated host: you get a physical server
+- Placement Groups
+  - cluster: same server
+  - spread different server, diff az
+  - partition: different rack?
+- capacity reservation: taxi at your door (you pay)
 
 ## Enhanced Networking
 - Elastic Network Adapter
