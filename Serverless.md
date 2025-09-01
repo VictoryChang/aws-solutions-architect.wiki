@@ -1,26 +1,26 @@
+# Messaging Services
+| Feature / Aspect     | SQS                                                                 | Amazon MQ                                                   |
+|----------------------|---------------------------------------------------------------------|-------------------------------------------------------------|
+| Purpose              | Message queue service (< 256KB per message)                         | Queue for JSM/AMQP/MQTT/OpenWire/STOMP                      |
+| Usage                | Use cases: decoupling, reduce throttling                            | For migration (use SNS/SQS for new apps)                    |
+| HA                   | Both producers and consumers can be in ASG                          |                                                             |
+| Bandwidth / Limits   | Standard (infinite), FIFO (300/s, 3000/s if batched)                |                                                             |
+| Polling              | Short/long polling*                                                 |                                                             |
+| Retention / Timeout  | Retained for 4 days by default, up to 14 days; visibility timeout   |                                                             |
+| Ownership / Access   | Queue policies allow other accounts                                 | Private VPC support only  
+
+
 # Lambda
 - SnapStart: snapshots memory and storage when initialization of a new version is finished, low latency to access. Goes around cold starts.
   - supports Java (free), Python, .NET
 - Credentials: you can hide environment variables by using KMS. The default will show to everyone on Lambda console. Use KMS instead so that you can restrict access to actual content.
 - Up to 10 GB of ephemeral storage
 
-# Amazon MQ
-- queue for JSM/AMQP/MQTT/OpenWire/STOMP
-- for migration (use SNS/SQS for new apps)
-- private VPC support only
+
 
 # SNS
 - use case: fanout architecture
 
-# SQS
-- < 256KB
-- visibility timeout
-- retained for 4 days by default, can be changed to up to 14 days
-- both producers and consumers can be in ASG
-- standard (infinite), FIFO (300/s, 3000/s if batched)
-- short/long polling*
-- queue policies allow other accounts
-- use cases: decoupling, reduce throttling
 
 
 # EventBridge
