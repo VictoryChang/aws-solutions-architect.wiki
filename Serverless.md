@@ -47,7 +47,7 @@
 
 # Firehose
 - Near real-time (~60)
-- Consume > transform (lambda) -> load
+- Consume > transform (lambda, optional) -> load
 - Target HTTP, Splunk, Redshift, Opensearch, S3
 - Source: Kinesis Data Streams
 - Batches and runs 1MB/60s before sending
