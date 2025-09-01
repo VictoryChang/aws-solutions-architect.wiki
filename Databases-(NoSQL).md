@@ -1,19 +1,3 @@
-# Athena
-- query schema S3
-- original is unmodified
-- structured, semi-structured, unstructured
-- cloudtrail, elb logs, flow logs, glie, webserver logs, etc
-- for one off since this is serverless (low cost)
-- federated query (connector to non-S3)
-- SQL
-- Reads: CSV, JSON, ORC, Avro, Parquet (prefer columnar)
-- S3 -> Athena -> QuickSight
-- Can use Glue to move to Parquet
-- Can Compress
-- Can Partition S3 for easier querying (month=1/day=3, and so forth)
-- Better for larger files
-- ? Can run search using lambda (as a data source connector)
-
 # DynamoDB
 - single-digit ms read
 - infinite rows, 400kb/item
