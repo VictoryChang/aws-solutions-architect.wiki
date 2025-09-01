@@ -22,22 +22,14 @@
 - AWS S3, EFS, FSx
 - Can schedule and run incremental
 
-# Storage Gateway - Volume
-- iSCSI (raw block)
-- storage mode is on prem
-- cache mode: extend datacenter because storage is on AWS, cache is on prem
+# Storage Gateway
+- Extending your on-prem storage with AWS
+| Gateway Type | Key Features / Notes                                                                 |
+|--------------|-------------------------------------------------------------------------------------|
+| Volume       | - iSCSI (raw block) <br> - Storage mode is on-prem <br> - Cache mode: extend datacenter because storage is on AWS, cache is on-prem <br> - EBS |
+| File         | - Link on-prem to S3 <br> - NFS/SMB <br> - Local cache on-prem                       |
+| Tape         | - Sequential <br> - iSCSI <br> - Local cache <br> - Library -> S3, Shelf -> Glacier <br> - Historical backups |
 
-# Storage Gateway - File
-- link on prem to S3
-- NSF/SMB
-- local cache on prem
-
-# Storage Gateway - Tape
-- Sequential
-- iSCSI
-- local cache
-- library -> S3, shelf -> Glacier
-- historical backups
 
 # Transfer Family
 - to and from S3/EFS
