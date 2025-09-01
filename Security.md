@@ -16,6 +16,13 @@
 - secrets/rotation/integration with services
 - Has additional costs
 
+- SSM
+  - Session Manager: Connect to an EC2 without SSH
+  - Run Command: Run a command on EC2 using above
+  - Patch Manager: Run a patch using above
+  - Maintenance Window: Using above
+  - Automation: Restarts, Snapshots, using runbooks
+
 # CloudHSM
 - like KMS
 - Hardware Security Module
