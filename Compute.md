@@ -48,7 +48,6 @@
 - Enhanced Networking:
   - Host knows multiple ENIs are talking to it
   - Up I/O, lower host CPU, Up bandwidth, Up packets/sec, Lower latency
-- Session stickiness
 - Launch Config (v1): ASG only, Launch Template(v2): versions, placement groups, ASG and directly
   - both not modifiable
 - Metrics:
