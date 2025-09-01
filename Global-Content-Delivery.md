@@ -30,6 +30,16 @@
 - regional
 - for CloudFront, this must be us-east-1
 - Will inform eventbridge when certs are about to expire (i.e. 30 days)
+- TLS Certs for In-Flight (HTTPS)
+- Has auto renewal
+- Free to use public, also has private
+- Applies to All ELB, CloudFront, and API Gateway
+- Does not apply to EC2
+- Validate with DNS (needs a CNAME) (Email other option)
+- Ourside public has not automated rotation
+- Daily checks:  Config, 45 Day as well
+- Edge-Optimized API GW -> TLS Cert must be in the same region as CloudFront
+- Regional: TLS cert myst be on the same region as the API stage
 
 # Local Zones:
 - for low latency
