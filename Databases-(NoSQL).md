@@ -66,26 +66,12 @@
   - can be copied to another region
 - source: Firehose, DMS
 
-# Neptune
-- streams
-
-## Consistency?
-- 3AZ, one node is leader
-- replication (ms) is eventually consistent
-- strongly consist: read the leader node
 
 |Database|Purpose|Sources -> Targets|
 |---|---|---|
 |DocumentDB|MongoDB (NoSQL)||
-|ElastiCache|Caching, Leaderboards (sorted sets)|Redis/ValKey/Memcached|
-|Neptune|Graph||
+|ElastiCache|Caching, Leaderboards (sorted sets)|Redis/ValKey/Memcached (autodiscovery, health checks)|
+|Neptune|Graph|Streams|
 |Timestream|Time series|IOT/Logs -> QuickSight, SageMaker, Grafana, any JDBC|
 |OpenSearch|ElasticSearch|real-time search, analysis, visualization|
-
-
-
-# Elasticache (Memcached)
-- Autodiscovery: Find associated nodes automatically, without you having to hardcode them. Has health checking.
-
-# KeySpaces
-- Managed Apache Cassandra (NoSQL)
+|KeySpaces|Managed Apache Cassandra||
