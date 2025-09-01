@@ -5,7 +5,7 @@
 - cloudtrail, elb logs, flow logs, glie, webserver logs, etc
 - for one off since this is serverless (low cost)
 - federated query (connector to non-S3)
-- Serverless SQL
+- SQL
 - Reads: CSV, JSON, ORC, Avro, Parquet (prefer columnar)
 - S3 -> Athena -> QuickSight
 - Can use Glue to move to Parquet
@@ -17,7 +17,7 @@
 # DynamoDB
 - single-digit ms read
 - infinite rows, 400kb/item
-- on demand/provisioned (WCR, RCU)
+- on demand/provisioned (WCU, RCU)
 - backup: on demand or 35 day 1 sec granularity
 - Transactions: DynamoDB+NoSQL + ACID
 - Has auto-scaling
