@@ -45,3 +45,6 @@
 - user more smaller instances
 - queues: ApproximateNumberOfMessagesVisible, CPUUtilization (standard), ApproximateAgeOfOldestMessage (to meet time-sensitive tasks)
 - you can temporarily pause scaling
+- cross zone: Distribute traffic (by load) evenly across AZs (free for ALB, cost for NLB/GW)
+- Server Name Indication: Use on ALB to route traffic to different domains using different certs
+- Sticky Sessions
