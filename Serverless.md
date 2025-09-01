@@ -92,6 +92,7 @@
 - region: one region
 - private: inside your VPC
 - max: 29 seconds
+- can throttle (choose #/second from an IP)
 
 # OpenSearch
 - dashboard
