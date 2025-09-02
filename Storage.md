@@ -125,12 +125,6 @@
 - Lifecycle policies can move data automatically, and back to Standard (when used)
 - Types: Standard (multi-az, prod) / One ZOne (Dev, with backups)
 
-# AWS Backup:
-- Multi-account and Multi-region
-- Consolidate management
-- plans, frequency, etc
-- sources, destinations, locks
-
 # FSx - you rent a file server from AWS that is used for specific purposes
 - FSx for Lustre: high performance, parallel file system for hot data // use case: ML workloads
 - FSx for NetAPP ONTAP: can consolidate windows (SMB) and linux (NSF) storage
